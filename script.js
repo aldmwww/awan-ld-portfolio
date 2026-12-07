@@ -2,7 +2,7 @@
   const TRANSLATIONS = {
     en: {
       brandRole: "L&D & Training Operations",
-      sidebarTitle: "Learning & Development Specialist",
+      sidebarTitle: "Learning & Development Professional",
       navHome: "Overview",
       navAbout: "Profile",
       navExpertise: "Capabilities",
@@ -15,77 +15,73 @@
       heroHeadlineMain:
         "Designing structured learning systems and operational training that scale.",
       heroLead:
-        "I am Muhammad Ali Darmawan (Awan), a Learning & Development practitioner experienced in onboarding delivery, training operations, instructional design, and practical digital tools that improve training visibility and execution.",
+        "I am Muhammad Ali Darmawan (Awan), a Learning & Development professional experienced in onboarding delivery, training operations, instructional design, and practical digital systems that improve training visibility and execution.",
       heroPrimaryCta: "Explore Projects & Case Studies",
       heroSecondaryCta: "Get in Touch",
       panelKicker: "CURRENT FOCUS",
-      panelTitle: "Training & Onboarding Officer at Astro",
+      panelTitle: "Training HUB Officer at Astro Mitra Management",
       panelText:
-        "Delivering operational onboarding sessions, managing pre-OJT readiness and participant data workflows, and building internal tracking tools for field trainers and cross-functional stakeholders.",
+        "Delivering operational onboarding and Pre-OJT programs, maintaining a centralized SSOT database for 450+ participants, and building real-time monitoring dashboards and facility booking systems.",
       factEduLabel: "Education",
       factEduValue: "B.Ed. in Educational Technology, UNY (GPA 3.88, Cum Laude)",
       factPrevLabel: "Previous Role",
       factPrevValue: "Assistant Supervisor – Training & Support, Visi Prima Nusantara",
       statsContextLabel: "ASTRO TRAINING & ONBOARDING REACH (TO DATE)",
       stat1Label: "Onboarding Participants",
-      stat1Sub: "Operational roles across hubs",
-      stat2Label: "Assessment Completion",
+      stat1Sub: "Driver, Picker & IC QA roles",
+      stat2Label: "Post-Test Pass Rate",
       stat2Sub: "Pre-OJT readiness verification",
       stat3Label: "Average Satisfaction",
       stat3Sub: "Participant session feedback",
       stat4Label: "Weekly Sessions",
-      stat4Sub: "Live online onboarding delivery",
+      stat4Sub: "Online & face-to-face delivery",
       aboutTag: "01 / PROFILE & EXPERIENCE",
       aboutHeading: "Bridging facilitation, instructional design, and training operations",
       aboutP1:
-        "My background in Educational Technology shapes how I approach workplace learning: effective training requires clear learning objectives, structured delivery, reliable operational tracking, and continuous evaluation.",
+        "My background in Educational Technology shapes how I approach workplace learning: effective training requires clear learning objectives, structured delivery, reliable operational tracking, and continuous evaluation using ADDIE, CIPP, and Kirkpatrick frameworks.",
       aboutP2:
-        "Across fast-paced operations and educational technology environments, I have facilitated live onboarding and Training of Trainers programs, designed practical learning guides, and built lightweight digital systems that reduce manual coordination and improve visibility across teams.",
+        "Across fast-paced operational and education-technology environments, I have facilitated large-scale onboarding and Training of Trainers programs, designed practical learning resources, and built lightweight digital systems that streamline training coordination and visibility.",
       eduBoxLabel: "ACADEMIC FOUNDATION",
       eduBoxTitle: "Universitas Negeri Yogyakarta (2020–2024)",
       eduBoxDesc:
         "Bachelor’s Degree in Educational Technology • GPA 3.88 / 4.00 (Cum Laude)",
-      exp1Period: "Current Role",
-      exp1Role: "Training & Onboarding Officer",
+      exp1Period: "July 2026 – Present",
+      exp1Role: "Training HUB Officer",
       exp1B1:
-        "Facilitate online onboarding sessions 2–3 times per week for diverse operational roles.",
+        "Facilitate online and face-to-face onboarding programs (7–8 sessions weekly) for 2,200+ participants across Driver, Picker, and IC QA roles, achieving a 95% post-test pass rate and 4.6/5 satisfaction score.",
       exp1B2:
-        "Manage participant administration, post-test completion, and pre-OJT readiness workflows across multiple Hubs, including direct coordination for five Hubs.",
+        "Conduct Pre-On-the-Job Training (Pre-OJT) programs for 40–60 participants per batch, directly supporting 3 out of 7 new HUB launch programs.",
       exp1B3:
-        "Track participant intake through the first five days of OJT using SSOT POJ data structures.",
+        "Built a centralized Single Source of Truth (SSOT) database for 450+ Pre-OJT participants and a real-time learning monitoring dashboard used by 6 field trainers.",
       exp1B4:
-        "Developed an active OJT monitoring dashboard used by field Ranger trainers and cross-functional stakeholders to monitor learning progress.",
-      exp2Period: "Previous Experience",
+        "Designed a web-based room booking system for 7 Mini Training Center rooms (integrating Google Apps Script, Sheets, Calendar, and automated emails) and structured the Trainer Book for field trainers and HUB supervisors.",
+      exp2Period: "July 2025 – July 2026",
       exp2Role:
-        "Assistant Supervisor – Training & Support (formerly Training & Support)",
+        "Assistant Supervisor – Training and Support (formerly Training and Support Staff)",
       exp2B1:
-        "Conducted Training Needs Analysis (TNA) and delivered structured platform training and ongoing support for partner schools.",
+        "Conducted internal Training Needs Analysis (TNA) and designed a 4-day structured training program on public speaking and client communication, lifting post-training assessment scores from 79–88 to 100.",
       exp2B2:
-        "Completed 43 on-site and structured school monitoring visits to evaluate implementation and adoption.",
+        "Facilitated Training of Trainers (ToT) for Support Staff and handled escalated client issues to maintain service quality and product communication accuracy.",
       exp2B3:
-        "Designed user tutorials, step-by-step guides, and digital learning resources for educators and administrators.",
+        "Designed and delivered structured onboarding and product training programs for 21 partner schools to support platform adoption.",
       exp2B4:
-        "Facilitated Training of Trainers (ToT) and developed internal public speaking and client communication workshops.",
+        "Developed video tutorials, step-by-step guides, and interactive learning resources, and executed 43 on-site school monitoring visits.",
       capTag: "02 / CORE CAPABILITIES",
       capHeading: "End-to-end Learning & Development execution",
       cap1Title: "Instructional & Learning Experience Design",
       cap1Desc:
-        "Structuring competency-based syllabi, onboarding curricula, facilitator guides, job aids, and self-paced learning modules aligned with real operational tasks.",
+        "Structuring competency-based syllabi, Trainer Books, onboarding curricula, job aids, and blended learning modules aligned with operational tasks.",
       cap2Title: "Training Operations & Delivery",
       cap2Desc:
-        "Coordinating high-volume participant cohorts, live virtual facilitation, Training of Trainers (ToT), multi-site rollouts, and pre-OJT readiness pipelines.",
+        "Coordinating high-volume participant cohorts, live online and face-to-face facilitation, Training of Trainers (ToT), HUB launch readiness, and facility scheduling.",
       cap3Title: "Learning Evaluation & TNA",
       cap3Desc:
-        "Running Training Needs Analysis, pre/post-test verification, early OJT tracking, field monitoring visits, and satisfaction analysis to refine program quality.",
-      cap4Title: "Digital Learning & Workflow Tools",
+        "Running Training Needs Analysis, pre/post-test assessment verification, early OJT tracking, on-site monitoring visits, and CIPP/Kirkpatrick evaluation.",
+      cap4Title: "Digital Learning & Workflow Automation",
       cap4Desc:
-        "Building practical dashboards, structured tracking sheets, and internal booking systems that connect training data with daily operational execution.",
+        "Building real-time monitoring dashboards, centralized SSOT databases, asset trackers, and automated room reservation workflows.",
       projTag: "03 / PROJECTS & CASE STUDIES",
       projHeading: "Systems, programs, and operational solutions",
-      filterAll: "All",
-      filterOps: "Operations",
-      filterTech: "Technology",
-      filterTrain: "Training",
       viewCaseStudy: "Quick Summary →",
       openFullCaseStudy: "Open Full Case Study ↗",
       viewModuleDetails: "Inspect Module Design →",
@@ -97,9 +93,6 @@
       contactHeading: "Let’s discuss Learning & Development initiatives",
       contactDesc:
         "Available for discussions regarding Learning & Development, Training Operations, Instructional Design, and digital learning projects.",
-      copyEmailBtn: "Copy Email Address",
-      copiedFeedback: "Email address copied to clipboard.",
-      copyFallbackFeedback: "Please copy the email address shown above.",
       modalContext: "Context & Operational Need",
       modalApproach: "Design & Execution Approach",
       modalImpact: "Outcome & Operational Impact",
@@ -110,7 +103,7 @@
     },
     id: {
       brandRole: "L&D & Operasional Pelatihan",
-      sidebarTitle: "Spesialis Learning & Development",
+      sidebarTitle: "Profesional Learning & Development",
       navHome: "Ringkasan",
       navAbout: "Profil",
       navExpertise: "Kapabilitas",
@@ -123,77 +116,73 @@
       heroHeadlineMain:
         "Merancang sistem pembelajaran terstruktur dan operasional pelatihan yang terukur.",
       heroLead:
-        "Saya Muhammad Ali Darmawan (Awan), praktisi Learning & Development dengan pengalaman dalam fasilitasi onboarding, operasional pelatihan, desain instruksional, dan pengembangan alat digital untuk meningkatkan visibilitas serta efektivitas pelatihan.",
+        "Saya Muhammad Ali Darmawan (Awan), praktisi Learning & Development dengan pengalaman dalam fasilitasi onboarding, operasional pelatihan, desain instruksional, dan pengembangan sistem digital untuk meningkatkan visibilitas serta efektivitas pelatihan.",
       heroPrimaryCta: "Lihat Proyek & Studi Kasus",
       heroSecondaryCta: "Hubungi Saya",
       panelKicker: "FOKUS SAAT INI",
-      panelTitle: "Training & Onboarding Officer di Astro",
+      panelTitle: "Training HUB Officer di Astro Mitra Management",
       panelText:
-        "Membawakan sesi onboarding operasional, mengelola alur kesiapan pra-OJT dan data peserta, serta membangun sistem pemantauan internal bagi trainer lapangan dan pemangku kepentingan terkait.",
+        "Membawakan program onboarding operasional dan Pre-OJT, mengelola database SSOT terpusat untuk 450+ peserta, serta membangun dashboard pemantauan real-time dan sistem booking ruangan.",
       factEduLabel: "Pendidikan",
       factEduValue: "S1 Teknologi Pendidikan, UNY (IPK 3,88, Cum Laude)",
       factPrevLabel: "Pengalaman Sebelumnya",
       factPrevValue: "Assistant Supervisor – Training & Support, Visi Prima Nusantara",
       statsContextLabel: "CAPAIAN TRAINING & ONBOARDING DI ASTRO (HINGGA SAAT INI)",
       stat1Label: "Peserta Onboarding",
-      stat1Sub: "Peran operasional di berbagai hub",
-      stat2Label: "Penyelesaian Asesmen",
+      stat1Sub: "Peran Driver, Picker & IC QA",
+      stat2Label: "Tingkat Kelulusan Post-Test",
       stat2Sub: "Verifikasi kesiapan pra-OJT",
       stat3Label: "Rata-Rata Kepuasan",
       stat3Sub: "Umpan balik sesi dari peserta",
       stat4Label: "Sesi Mingguan",
-      stat4Sub: "Pelaksanaan onboarding daring rutin",
+      stat4Sub: "Pelaksanaan daring & tatap muka",
       aboutTag: "01 / PROFIL & PENGALAMAN",
       aboutHeading:
         "Menghubungkan fasilitasi, desain instruksional, dan operasional pelatihan",
       aboutP1:
-        "Latar belakang Teknologi Pendidikan membentuk cara saya merancang pembelajaran kerja: pelatihan yang efektif membutuhkan tujuan belajar yang jelas, penyampaian terstruktur, pencatatan operasional yang rapi, dan evaluasi berkelanjutan.",
+        "Latar belakang Teknologi Pendidikan membentuk cara saya merancang pembelajaran kerja: pelatihan yang efektif membutuhkan tujuan belajar yang jelas, penyampaian terstruktur, pencatatan operasional yang rapi, dan evaluasi berkelanjutan dengan kerangka ADDIE, CIPP, serta Kirkpatrick.",
       aboutP2:
-        "Di lingkungan operasional yang bergerak cepat maupun teknologi pendidikan, saya telah memfasilitasi program onboarding dan Training of Trainers, menyusun panduan belajar praktis, serta membangun sistem digital ringan yang mengurangi koordinasi manual.",
+        "Di lingkungan operasional yang bergerak cepat maupun teknologi pendidikan, saya telah memfasilitasi program onboarding berskala besar dan Training of Trainers, menyusun materi belajar praktis, serta membangun sistem digital yang menyederhanakan koordinasi pelatihan.",
       eduBoxLabel: "LATAR BELAKANG AKADEMIK",
       eduBoxTitle: "Universitas Negeri Yogyakarta (2020–2024)",
       eduBoxDesc: "S1 Teknologi Pendidikan • IPK 3,88 / 4,00 (Cum Laude)",
-      exp1Period: "Peran Saat Ini",
-      exp1Role: "Training & Onboarding Officer",
+      exp1Period: "Juli 2026 – Sekarang",
+      exp1Role: "Training HUB Officer",
       exp1B1:
-        "Memfasilitasi sesi onboarding daring 2–3 kali per minggu untuk berbagai peran operasional.",
+        "Memfasilitasi program onboarding daring dan tatap muka (7–8 sesi per minggu) untuk 2.200+ peserta peran Driver, Picker, dan IC QA dengan tingkat kelulusan post-test 95% serta skor kepuasan 4,6/5.",
       exp1B2:
-        "Mengelola administrasi peserta, penyelesaian post-test, dan alur kesiapan pra-OJT di berbagai Hub, termasuk menangani lima Hub secara langsung.",
+        "Menyelenggarakan program Pre-On-the-Job Training (Pre-OJT) untuk 40–60 peserta per batch, mendukung langsung 3 dari 7 peluncuran HUB baru.",
       exp1B3:
-        "Memantau data peserta masuk hingga lima hari pertama OJT menggunakan struktur data SSOT POJ.",
+        "Membangun database Single Source of Truth (SSOT) terpusat untuk 450+ peserta Pre-OJT serta dashboard pemantauan belajar real-time yang digunakan oleh 6 field trainer.",
       exp1B4:
-        "Mengembangkan dashboard pemantauan OJT yang digunakan secara aktif oleh trainer lapangan (Ranger) dan pemangku kepentingan lintas divisi.",
-      exp2Period: "Pengalaman Sebelumnya",
+        "Merancang sistem booking ruangan berbasis web untuk 7 ruangan Mini Training Center (terintegrasi Google Apps Script, Sheets, Calendar, dan email otomatis) serta menyusun Trainer Book.",
+      exp2Period: "Juli 2025 – Juli 2026",
       exp2Role:
-        "Assistant Supervisor – Training & Support (sebelumnya Training & Support)",
+        "Assistant Supervisor – Training and Support (sebelumnya Training and Support Staff)",
       exp2B1:
-        "Melaksanakan Training Needs Analysis (TNA) serta memberikan pelatihan penggunaan platform dan dukungan berkelanjutan bagi sekolah mitra.",
+        "Melaksanakan Training Needs Analysis (TNA) internal dan merancang program pelatihan 4 hari tentang public speaking serta komunikasi klien, meningkatkan skor post-test dari 79–88 menjadi 100.",
       exp2B2:
-        "Menjalankan 43 kunjungan monitoring sekolah secara terstruktur untuk mengevaluasi implementasi dan adopsi sistem.",
+        "Memfasilitasi Training of Trainers (ToT) bagi tim Support serta menangani eskalasi kendala klien untuk menjaga kualitas layanan dan akurasi komunikasi produk.",
       exp2B3:
-        "Merancang tutorial pengguna, panduan langkah demi langkah, dan sumber belajar digital bagi pendidik dan admin sekolah.",
+        "Merancang dan membawakan program onboarding serta pelatihan produk terstruktur bagi 21 sekolah mitra untuk mendukung adopsi platform.",
       exp2B4:
-        "Memfasilitasi Training of Trainers (ToT) serta menyusun pelatihan internal public speaking dan komunikasi klien.",
+        "Mengembangkan video tutorial, panduan langkah demi langkah, dan sumber belajar interaktif, serta melaksanakan 43 kunjungan monitoring sekolah.",
       capTag: "02 / KAPABILITAS UTAMA",
       capHeading: "Eksekusi Learning & Development secara menyeluruh",
       cap1Title: "Desain Instruksional & Pengalaman Belajar",
       cap1Desc:
-        "Menyusun silabus berbasis kompetensi, kurikulum onboarding, panduan fasilitator, job aids, dan modul belajar mandiri yang selaras dengan tugas operasional.",
+        "Menyusun silabus berbasis kompetensi, Trainer Book, kurikulum onboarding, job aids, dan modul pembelajaran campuran yang selaras dengan tugas operasional.",
       cap2Title: "Operasional & Pelaksanaan Pelatihan",
       cap2Desc:
-        "Mengelola peserta dalam jumlah besar, fasilitasi kelas virtual, Training of Trainers (ToT), implementasi multi-lokasi, dan alur kesiapan pra-OJT.",
+        "Mengelola peserta dalam jumlah besar, fasilitasi daring maupun tatap muka, Training of Trainers (ToT), kesiapan pembukaan HUB, serta penjadwalan fasilitas.",
       cap3Title: "Evaluasi Pembelajaran & TNA",
       cap3Desc:
-        "Menjalankan Training Needs Analysis, verifikasi pre/post-test, pemantauan awal OJT, kunjungan lapangan, dan analisis kepuasan peserta.",
-      cap4Title: "Pembelajaran Digital & Sistem Alur Kerja",
+        "Menjalankan Training Needs Analysis, verifikasi asesmen pre/post-test, pelacakan awal OJT, kunjungan monitoring lapangan, serta evaluasi CIPP/Kirkpatrick.",
+      cap4Title: "Pembelajaran Digital & Otomatisasi Alur Kerja",
       cap4Desc:
-        "Membangun dashboard pemantauan, lembar pelacakan terstruktur, dan sistem reservasi internal yang menghubungkan data pelatihan dengan operasional harian.",
+        "Membangun dashboard pemantauan real-time, database SSOT terpusat, sistem pelacakan aset, dan alur reservasi ruangan otomatis.",
       projTag: "03 / PROYEK & STUDI KASUS",
       projHeading: "Sistem, program, dan solusi operasional",
-      filterAll: "Semua",
-      filterOps: "Operasional",
-      filterTech: "Teknologi",
-      filterTrain: "Pelatihan",
       viewCaseStudy: "Ringkasan Cepat →",
       openFullCaseStudy: "Buka Studi Kasus Lengkap ↗",
       viewModuleDetails: "Lihat Detail Modul →",
@@ -205,9 +194,6 @@
       contactHeading: "Mari diskusikan inisiatif Learning & Development",
       contactDesc:
         "Terbuka untuk diskusi seputar Learning & Development, Operasional Pelatihan, Desain Instruksional, dan proyek pembelajaran digital.",
-      copyEmailBtn: "Salin Alamat Email",
-      copiedFeedback: "Alamat email berhasil disalin.",
-      copyFallbackFeedback: "Silakan salin alamat email yang tertera di atas.",
       modalContext: "Konteks & Kebutuhan Operasional",
       modalApproach: "Pendekatan Desain & Pelaksanaan",
       modalImpact: "Hasil & Dampak Operasional",
@@ -219,12 +205,10 @@
   };
 
   let currentLang = "en";
-  let currentFilter = "all";
   let lastFocusedElement = null;
 
   const projectsGrid = document.getElementById("projectsGrid");
   const learningGrid = document.getElementById("learningGrid");
-  const filterButtons = document.querySelectorAll(".filter-btn");
   const langButtons = document.querySelectorAll(".lang-btn");
   const menuToggle = document.getElementById("menuToggle");
   const sidebarNav = document.getElementById("sidebarNav");
@@ -234,8 +218,6 @@
   const modalCategory = document.getElementById("modalCategory");
   const modalBody = document.getElementById("modalBody");
   const closeModalBtn = document.getElementById("closeModalBtn");
-  const copyEmailBtn = document.getElementById("copyEmailBtn");
-  const copyFeedback = document.getElementById("copyFeedback");
   const yearEl = document.getElementById("currentYear");
 
   if (yearEl) {
@@ -271,11 +253,7 @@
     if (!projectsGrid || typeof PORTFOLIO_DATA === "undefined") return;
     const dict = TRANSLATIONS[currentLang];
 
-    const filtered = PORTFOLIO_DATA.projects.filter((project) => {
-      return currentFilter === "all" || project.category === currentFilter;
-    });
-
-    projectsGrid.innerHTML = filtered
+    projectsGrid.innerHTML = PORTFOLIO_DATA.projects
       .map((project) => {
         const content = getLocalizedItem(project);
         const metricsHtml = content.metrics
@@ -285,7 +263,12 @@
         return `
           <article class="project-card">
             <div class="project-card__media">
-              <img src="${escapeHTML(project.image)}" alt="${escapeHTML(content.title)}" loading="lazy" />
+              <img
+                src="${escapeHTML(project.image)}"
+                alt="${escapeHTML(content.title)}"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='assets/images/project-placeholder.svg'"
+              />
             </div>
             <div class="project-card__body">
               <div class="project-card__meta">
@@ -320,7 +303,12 @@
         return `
           <article class="learning-card">
             <div class="learning-card__media">
-              <img src="${escapeHTML(sample.image)}" alt="${escapeHTML(content.title)}" loading="lazy" />
+              <img
+                src="${escapeHTML(sample.image)}"
+                alt="${escapeHTML(content.title)}"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='assets/images/project-placeholder.svg'"
+              />
             </div>
             <div class="learning-card__body">
               <span class="learning-card__format">${escapeHTML(content.format)}</span>
@@ -355,7 +343,12 @@
     modalTitle.textContent = content.title;
 
     modalBody.innerHTML = `
-      <img class="modal__image" src="${escapeHTML(project.image)}" alt="${escapeHTML(content.title)}" />
+      <img
+        class="modal__image"
+        src="${escapeHTML(project.image)}"
+        alt="${escapeHTML(content.title)}"
+        onerror="this.onerror=null;this.src='assets/images/project-placeholder.svg'"
+      />
       <div class="modal__section">
         <h4>${escapeHTML(dict.modalContext)}</h4>
         <p>${escapeHTML(content.context)}</p>
@@ -392,7 +385,12 @@
     modalTitle.textContent = content.title;
 
     modalBody.innerHTML = `
-      <img class="modal__image" src="${escapeHTML(sample.image)}" alt="${escapeHTML(content.title)}" />
+      <img
+        class="modal__image"
+        src="${escapeHTML(sample.image)}"
+        alt="${escapeHTML(content.title)}"
+        onerror="this.onerror=null;this.src='assets/images/project-placeholder.svg'"
+      />
       <div class="modal__section">
         <h4>${escapeHTML(dict.modalAudience)}</h4>
         <p>${escapeHTML(content.audience)}</p>
@@ -435,14 +433,6 @@
       applyStaticTranslations();
       renderProjects();
       renderLearningSamples();
-    });
-  });
-
-  filterButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      currentFilter = btn.getAttribute("data-filter") || "all";
-      filterButtons.forEach((b) => b.classList.toggle("is-active", b === btn));
-      renderProjects();
     });
   });
 
@@ -491,21 +481,6 @@
         sidebarNav.classList.remove("is-open");
         menuToggle.setAttribute("aria-expanded", "false");
       });
-    });
-  }
-
-  if (copyEmailBtn) {
-    copyEmailBtn.addEventListener("click", async () => {
-      const emailLink = document.getElementById("emailLink");
-      const email = emailLink ? emailLink.getAttribute("data-email") : "";
-      const dict = TRANSLATIONS[currentLang];
-
-      try {
-        await navigator.clipboard.writeText(email);
-        copyFeedback.textContent = dict.copiedFeedback;
-      } catch (_err) {
-        copyFeedback.textContent = dict.copyFallbackFeedback;
-      }
     });
   }
 
