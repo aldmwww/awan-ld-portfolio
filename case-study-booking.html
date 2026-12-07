@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study: Mini Training Center Booking System — Awan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="site-shell">
+    <aside class="sidebar" aria-label="Case Study Navigation">
+      <div class="sidebar__top">
+        <a href="index.html" class="brand">
+          <span class="brand__mark" aria-hidden="true">AD</span>
+          <span class="brand__text">
+            <strong>Awan</strong>
+            <small data-i18n="brandRole">L&amp;D &amp; Training Operations</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="sidebarNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="sidebar__body" id="sidebarNav">
+        <nav class="nav-list">
+          <a href="index.html#projects" class="nav-link" data-i18n="backPortfolio">← Back to Portfolio</a>
+          <a href="#overview" class="nav-link is-active" data-i18n="navOverview">Overview</a>
+          <a href="#flow" class="nav-link" data-i18n="navFlow">System Flow</a>
+          <a href="#impact" class="nav-link" data-i18n="navImpact">Contribution &amp; Impact</a>
+        </nav>
+
+        <div class="sidebar__footer">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="id">ID</button>
+          </div>
+          <p class="sidebar__availability" data-i18n="csNote">
+            Case study from web-based training room reservation work.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-content">
+      <section id="overview" class="section hero">
+        <div class="container">
+          <span class="eyebrow" data-i18n="csTag">CASE STUDY 03 • LEARNING TECHNOLOGY &amp; FACILITY OPS</span>
+          <h1 data-i18n="csTitle">Mini Training Center Room Booking System</h1>
+          <p class="hero__lead" data-i18n="csLead">
+            A web-based room booking workflow built for seven Mini Training Center rooms, connecting booking requests, data recording, calendar scheduling, and email notifications to reduce manual coordination and scheduling conflicts.
+          </p>
+
+          <div class="hero__actions">
+            <a href="index.html#projects" class="btn btn--secondary" data-i18n="backBtn">← Back to All Projects</a>
+            <a href="index.html#contact" class="btn btn--primary" data-i18n="contactBtn">Get in Touch →</a>
+          </div>
+
+          <div class="hero-stats-block">
+            <p class="hero-stats-label" data-i18n="metricsLabel">SYSTEM SCOPE SNAPSHOT</p>
+            <div class="hero__stats">
+              <article class="stat-card">
+                <span class="stat-card__value">7</span>
+                <span class="stat-card__label" data-i18n="m1Label">Training Rooms</span>
+                <span class="stat-card__sub" data-i18n="m1Sub">Mini Training Center rooms</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">4</span>
+                <span class="stat-card__label" data-i18n="m2Label">Connected Stages</span>
+                <span class="stat-card__sub" data-i18n="m2Sub">Web, Sheets, Calendar &amp; Email</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">Auto</span>
+                <span class="stat-card__label" data-i18n="m3Label">Email Confirmation</span>
+                <span class="stat-card__sub" data-i18n="m3Sub">Sent to booking requesters</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">Centralized</span>
+                <span class="stat-card__label" data-i18n="m4Label">Reservation Log</span>
+                <span class="stat-card__sub" data-i18n="m4Sub">Structured booking records</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="flow" class="section section--bordered">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag" data-i18n="flowTag">01 / CHALLENGE &amp; WORKFLOW</span>
+            <h2 data-i18n="flowHeading">Streamlining room reservations across seven training spaces</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="timeline-item">
+              <h3 data-i18n="probTitle">Challenge</h3>
+              <p data-i18n="probText">
+                Manual room booking coordination created challenges in reservation visibility and increased the risk of scheduling conflicts across training activities.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h3 data-i18n="solTitle">Solution</h3>
+              <p data-i18n="solText">
+                Implemented a web-based booking workflow integrated with Google Apps Script, Google Sheets, Google Calendar, and automated email notifications to record reservations, schedule events, and send confirmations.
+              </p>
+            </div>
+          </div>
+
+          <div class="cap-grid" style="margin-top: 24px;">
+            <article class="cap-card">
+              <span class="cap-card__num">01</span>
+              <h3 data-i18n="w1Title">Booking Website</h3>
+              <p data-i18n="w1Desc">Users submit room reservation requests through the web interface.</p>
+            </article>
+            <article class="cap-card">
+              <span class="cap-card__num">02</span>
+              <h3 data-i18n="w2Title">Google Sheets</h3>
+              <p data-i18n="w2Desc">Reservation details are recorded in a structured spreadsheet log.</p>
+            </article>
+            <article class="cap-card">
+              <span class="cap-card__num">03</span>
+              <h3 data-i18n="w3Title">Google Calendar</h3>
+              <p data-i18n="w3Desc">Reservations are scheduled in the calendar to improve schedule visibility.</p>
+            </article>
+            <article class="cap-card">
+              <span class="cap-card__num">04</span>
+              <h3 data-i18n="w4Title">Email Notification</h3>
+              <p data-i18n="w4Desc">Confirmation notifications are sent to the requester upon booking submission.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="impact" class="section section--bordered">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag" data-i18n="impTag">02 / MY CONTRIBUTION</span>
+            <h2 data-i18n="impHeading">Responsibilities &amp; operational benefits</h2>
+          </div>
+
+          <div class="timeline-item">
+            <ul class="clean-list">
+              <li data-i18n="c1">Handled system requirements and workflow design for reserving seven Mini Training Center rooms.</li>
+              <li data-i18n="c2">Designed the user interface and underlying data structure for reservation tracking.</li>
+              <li data-i18n="c3">Implemented the booking system and integrations across Google Apps Script, Google Sheets, Google Calendar, and email notifications.</li>
+              <li data-i18n="c4">Improved reservation visibility, simplified room coordination, and reduced the risk of scheduling conflicts.</li>
+            </ul>
+          </div>
+
+          <footer class="site-footer">
+            <p><a href="index.html" class="text-link" data-i18n="footerBack">← Return to Muhammad Ali Darmawan (Awan) Portfolio</a></p>
+          </footer>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const COPY = {
+        en: {
+          brandRole: "L&D & Training Operations",
+          backPortfolio: "← Back to Portfolio",
+          navOverview: "Overview",
+          navFlow: "System Flow",
+          navImpact: "Contribution & Impact",
+          csNote: "Case study from web-based training room reservation work.",
+          csTag: "CASE STUDY 03 • LEARNING TECHNOLOGY & FACILITY OPS",
+          csTitle: "Mini Training Center Room Booking System",
+          csLead: "A web-based room booking workflow built for seven Mini Training Center rooms, connecting booking requests, data recording, calendar scheduling, and email notifications to reduce manual coordination and scheduling conflicts.",
+          backBtn: "← Back to All Projects",
+          contactBtn: "Get in Touch →",
+          metricsLabel: "SYSTEM SCOPE SNAPSHOT",
+          m1Label: "Training Rooms",
+          m1Sub: "Mini Training Center rooms",
+          m2Label: "Connected Stages",
+          m2Sub: "Web, Sheets, Calendar & Email",
+          m3Label: "Email Confirmation",
+          m3Sub: "Sent to booking requesters",
+          m4Label: "Reservation Log",
+          m4Sub: "Structured booking records",
+          flowTag: "01 / CHALLENGE & WORKFLOW",
+          flowHeading: "Streamlining room reservations across seven training spaces",
+          probTitle: "Challenge",
+          probText: "Manual room booking coordination created challenges in reservation visibility and increased the risk of scheduling conflicts across training activities.",
+          solTitle: "Solution",
+          solText: "Implemented a web-based booking workflow integrated with Google Apps Script, Google Sheets, Google Calendar, and automated email notifications to record reservations, schedule events, and send confirmations.",
+          w1Title: "Booking Website",
+          w1Desc: "Users submit room reservation requests through the web interface.",
+          w2Title: "Google Sheets",
+          w2Desc: "Reservation details are recorded in a structured spreadsheet log.",
+          w3Title: "Google Calendar",
+          w3Desc: "Reservations are scheduled in the calendar to improve schedule visibility.",
+          w4Title: "Email Notification",
+          w4Desc: "Confirmation notifications are sent to the requester upon booking submission.",
+          impTag: "02 / MY CONTRIBUTION",
+          impHeading: "Responsibilities & operational benefits",
+          c1: "Handled system requirements and workflow design for reserving seven Mini Training Center rooms.",
+          c2: "Designed the user interface and underlying data structure for reservation tracking.",
+          c3: "Implemented the booking system and integrations across Google Apps Script, Google Sheets, Google Calendar, and email notifications.",
+          c4: "Improved reservation visibility, simplified room coordination, and reduced the risk of scheduling conflicts.",
+          footerBack: "← Return to Muhammad Ali Darmawan (Awan) Portfolio"
+        },
+        id: {
+          brandRole: "L&D & Operasional Pelatihan",
+          backPortfolio: "← Kembali ke Portofolio",
+          navOverview: "Ringkasan",
+          navFlow: "Alur Sistem",
+          navImpact: "Kontribusi & Dampak",
+          csNote: "Studi kasus dari sistem reservasi ruangan pelatihan berbasis web.",
+          csTag: "STUDI KASUS 03 • TEKNOLOGI PEMBELAJARAN & OPERASIONAL FASILITAS",
+          csTitle: "Sistem Booking Ruangan Mini Training Center",
+          csLead: "Alur booking ruangan berbasis web untuk tujuh ruangan Mini Training Center yang menghubungkan pengajuan reservasi, pencatatan data, penjadwalan kalender, dan notifikasi email guna mengurangi koordinasi manual serta risiko bentrok jadwal.",
+          backBtn: "← Kembali ke Semua Proyek",
+          contactBtn: "Hubungi Saya →",
+          metricsLabel: "RINGKASAN CAKUPAN SISTEM",
+          m1Label: "Ruangan Training",
+          m1Sub: "Ruangan Mini Training Center",
+          m2Label: "Tahapan Terhubung",
+          m2Sub: "Web, Sheets, Calendar & Email",
+          m3Label: "Konfirmasi Email",
+          m3Sub: "Dikirim ke pemohon reservasi",
+          m4Label: "Catatan Reservasi",
+          m4Sub: "Data pemesanan terstruktur",
+          flowTag: "01 / TANTANGAN & ALUR KERJA",
+          flowHeading: "Menyederhanakan reservasi ruangan di tujuh ruang pelatihan",
+          probTitle: "Tantangan",
+          probText: "Koordinasi booking ruangan secara manual menimbulkan tantangan dalam visibilitas reservasi dan meningkatkan risiko benturan jadwal antar kegiatan pelatihan.",
+          solTitle: "Solusi",
+          solText: "Mengimplementasikan alur booking berbasis web yang terintegrasi dengan Google Apps Script, Google Sheets, Google Calendar, dan notifikasi email otomatis untuk mencatat reservasi, menjadwalkan acara, serta mengirim konfirmasi.",
+          w1Title: "Website Booking",
+          w1Desc: "Pengguna mengajukan permintaan reservasi ruangan melalui antarmuka web.",
+          w2Title: "Google Sheets",
+          w2Desc: "Detail reservasi dicatat dalam log spreadsheet yang terstruktur.",
+          w3Title: "Google Calendar",
+          w3Desc: "Reservasi dijadwalkan di kalender untuk meningkatkan visibilitas jadwal.",
+          w4Title: "Notifikasi Email",
+          w4Desc: "Notifikasi konfirmasi dikirim kepada pemohon setelah pengajuan reservasi.",
+          impTag: "02 / KONTRIBUSI SAYA",
+          impHeading: "Tanggung jawab & manfaat operasional",
+          c1: "Menangani kebutuhan sistem dan desain alur kerja untuk reservasi tujuh ruangan Mini Training Center.",
+          c2: "Merancang antarmuka pengguna serta struktur data untuk pencatatan reservasi.",
+          c3: "Mengimplementasikan sistem booking beserta integrasi Google Apps Script, Google Sheets, Google Calendar, dan notifikasi email.",
+          c4: "Meningkatkan visibilitas reservasi, menyederhanakan koordinasi ruangan, dan mengurangi risiko bentrok jadwal.",
+          footerBack: "← Kembali ke Portofolio Muhammad Ali Darmawan (Awan)"
+        }
+      };
+
+      const langBtns = document.querySelectorAll(".lang-btn");
+      const menuToggle = document.getElementById("menuToggle");
+      const sidebarNav = document.getElementById("sidebarNav");
+
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        const dict = COPY[lang] || COPY.en;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+        langBtns.forEach((b) => b.classList.toggle("is-active", b.getAttribute("data-lang") === lang));
+      }
+
+      langBtns.forEach((btn) => {
+        btn.addEventListener("click", () => setLang(btn.getAttribute("data-lang")));
+      });
+
+      if (menuToggle && sidebarNav) {
+        menuToggle.addEventListener("click", () => {
+          const open = sidebarNav.classList.toggle("is-open");
+          menuToggle.setAttribute("aria-expanded", String(open));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
