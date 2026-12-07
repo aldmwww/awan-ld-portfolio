@@ -2,192 +2,155 @@ const PORTFOLIO_DATA = {
   projects: [
     {
       id: "ojt-monitoring-dashboard",
-      category: "technology",
-      image: "assets/images/project-monitoring-dashboard.svg",
+      image: "assets/images/monitoring-dashboard.png",
       caseStudyUrl: "case-study-monitoring.html",
       en: {
-        categoryLabel: "Learning Analytics & Operations Tool",
-        organization: "Astro",
-        title: "Onboarding & Early OJT Learning Monitoring System",
+        categoryLabel: "Learning Operations & Analytics",
+        organization: "Astro Mitra Management",
+        title: "Pre-OJT & Early OJT Learning Monitoring System",
         summary:
-          "Built a structured monitoring dashboard tracking participant intake from onboarding completion through the first five days of On-the-Job Training (OJT) using SSOT POJ data.",
-        metrics: ["Days 1–5 OJT Visibility", "SSOT POJ Integration", "Active Field & Stakeholder Use"],
+          "Built a centralized Single Source of Truth (SSOT) database for 450+ Pre-OJT participants and a real-time monitoring dashboard actively used by 6 field trainers.",
+        metrics: ["450+ Participant Records", "6 Field Trainers", "Real-Time SSOT Sync"],
         context:
-          "Field Ranger trainers and cross-functional stakeholders needed clear visibility into new joiner progress between online onboarding and early OJT execution across operational Hubs.",
+          "Participant intake, attendance, assessment scores, and satisfaction data were previously scattered across separate workflows, making it difficult for field trainers to monitor learning progress efficiently.",
         approach:
-          "Connected participant intake records with SSOT POJ tracking structures to standardize daily OJT check-ins, post-test readiness status, and early operational progression.",
+          "Consolidated participant data into a structured SSOT database, established a 3-person data submission workflow, and developed a real-time monitoring dashboard tracking progress through Pre-OJT and early OJT.",
         impact:
-          "Actively adopted by field trainers and cross-functional stakeholders to monitor onboarding throughput, identify follow-up needs early, and align operational handoffs."
+          "Adopted by 6 field trainers and relevant stakeholders to track learning progression in seconds, reduce reporting delays, and improve data accountability."
       },
       idLang: {
-        categoryLabel: "Analitik Pembelajaran & Alat Operasional",
-        organization: "Astro",
-        title: "Sistem Monitoring Pembelajaran Onboarding & Awal OJT",
+        categoryLabel: "Operasional & Analitik Pembelajaran",
+        organization: "Astro Mitra Management",
+        title: "Sistem Monitoring Pembelajaran Pre-OJT & Awal OJT",
         summary:
-          "Membangun dashboard pemantauan terstruktur untuk melacak peserta sejak selesai onboarding hingga lima hari pertama On-the-Job Training (OJT) menggunakan data SSOT POJ.",
-        metrics: ["Visibilitas OJT Hari 1–5", "Integrasi SSOT POJ", "Digunakan Aktif oleh Tim Lapangan"],
+          "Membangun database Single Source of Truth (SSOT) terpusat untuk 450+ peserta Pre-OJT serta dashboard pemantauan real-time yang digunakan aktif oleh 6 field trainer.",
+        metrics: ["450+ Data Peserta", "6 Field Trainer", "Sinkronisasi SSOT Real-Time"],
         context:
-          "Trainer lapangan (Ranger) dan pemangku kepentingan lintas divisi membutuhkan visibilitas yang jelas atas perkembangan peserta baru dari tahap onboarding daring hingga pelaksanaan awal OJT di berbagai Hub.",
+          "Data intake peserta, kehadiran, nilai asesmen, dan kepuasan sebelumnya tersebar di beberapa alur terpisah sehingga menyulitkan field trainer memantau perkembangan belajar secara efisien.",
         approach:
-          "Menghubungkan data peserta masuk dengan struktur pelacakan SSOT POJ untuk menstandarkan pemantauan harian OJT, status kesiapan post-test, dan progres operasional awal.",
+          "Mengkonsolidasikan data peserta ke dalam database SSOT terstruktur, menyusun alur pengiriman data bersama 3 anggota tim, dan membangun dashboard pemantauan real-time hingga tahap awal OJT.",
         impact:
-          "Digunakan secara aktif oleh trainer lapangan dan tim terkait untuk memantau kelancaran onboarding, mendeteksi kebutuhan pendampingan lebih awal, dan menyelaraskan proses serah terima operasional."
+          "Digunakan oleh 6 field trainer dan pemangku kepentingan terkait untuk memantau progres belajar dalam hitungan detik, mengurangi keterlambatan laporan, dan meningkatkan akuntabilitas data."
       }
     },
     {
       id: "operational-onboarding-program",
-      category: "operations",
-      image: "assets/images/project-onboarding-operations.svg",
+      image: "assets/images/onboarding-training.png",
       caseStudyUrl: "case-study-onboarding.html",
       en: {
-        categoryLabel: "Training Operations & Facilitation",
-        organization: "Astro",
-        title: "Multi-Hub Operational Onboarding & Pre-OJT Program",
+        categoryLabel: "Training Delivery & Operations",
+        organization: "Astro Mitra Management",
+        title: "Operational Onboarding & Pre-OJT Programs",
         summary:
-          "Managed end-to-end online onboarding delivery, post-test verification, and pre-OJT coordination across multiple Hubs, directly supporting five operational Hubs.",
-        metrics: ["~2,200 Participants", "95% Assessment Completion", "4.6 / 5 Satisfaction"],
+          "Delivered 7–8 weekly online and face-to-face onboarding sessions for 2,200+ Driver, Picker, and IC QA participants, alongside Pre-OJT batches supporting 3 of 7 new HUB launches.",
+        metrics: ["2,200+ Participants", "95% Post-Test Pass Rate", "4.6 / 5 Satisfaction"],
         context:
-          "High-frequency operational hiring required consistent onboarding sessions 2–3 times per week without sacrificing participant readiness before field placement.",
+          "Rapid operational scaling required structured, role-specific onboarding and Pre-OJT readiness programs (40–60 participants per batch) before participants entered live HUB operations.",
         approach:
-          "Standardized live online session delivery, participant data tracking, post-test administration, and pre-OJT readiness verification across multiple operational Hubs.",
+          "Facilitated virtual and HUB walk-in onboarding sessions, administered post-training assessments, and structured the Trainer Book with standardized modules, assessments, and operational guidelines.",
         impact:
-          "Trained approximately 2,200 participants with 95% assessment completion and an average session satisfaction score of 4.6 out of 5."
+          "Trained 2,200+ participants with a 95% post-test pass rate, 4.6/5 average satisfaction score, and direct operational readiness support for 3 out of 7 new HUB openings."
       },
       idLang: {
-        categoryLabel: "Operasional Pelatihan & Fasilitasi",
-        organization: "Astro",
-        title: "Program Onboarding Operasional Multi-Hub & Pra-OJT",
+        categoryLabel: "Pelaksanaan & Operasional Pelatihan",
+        organization: "Astro Mitra Management",
+        title: "Program Operational Onboarding & Pre-OJT",
         summary:
-          "Mengelola pelaksanaan onboarding daring, verifikasi post-test, dan koordinasi pra-OJT di berbagai Hub, termasuk menangani lima Hub operasional secara langsung.",
-        metrics: ["~2.200 Peserta", "95% Penyelesaian Asesmen", "Kepuasan 4,6 / 5"],
+          "Memfasilitasi 7–8 sesi onboarding daring dan tatap muka per minggu untuk 2.200+ peserta peran Driver, Picker, dan IC QA, serta batch Pre-OJT yang mendukung 3 dari 7 peluncuran HUB baru.",
+        metrics: ["2.200+ Peserta", "95% Kelulusan Post-Test", "Kepuasan 4,6 / 5"],
         context:
-          "Rekrutmen operasional berfrekuensi tinggi membutuhkan sesi onboarding yang konsisten sebanyak 2–3 kali per minggu dengan tetap menjaga kesiapan peserta sebelum penempatan lapangan.",
+          "Pertumbuhan operasional yang cepat membutuhkan program onboarding sesuai peran dan kesiapan Pre-OJT (40–60 peserta per batch) sebelum peserta terjun ke operasional HUB.",
         approach:
-          "Menstandarkan penyampaian sesi daring, pencatatan data peserta, pelaksanaan post-test, serta verifikasi kesiapan pra-OJT di berbagai Hub operasional.",
+          "Memfasilitasi sesi onboarding virtual dan tatap muka di HUB, melaksanakan post-test, serta menyusun Trainer Book berisi modul standar, asesmen, dan panduan operasional.",
         impact:
-          "Melatih sekitar 2.200 peserta dengan tingkat penyelesaian asesmen 95% dan skor kepuasan sesi rata-rata 4,6 dari 5."
+          "Melatih 2.200+ peserta dengan tingkat kelulusan post-test 95%, skor kepuasan rata-rata 4,6/5, serta dukungan kesiapan langsung pada 3 dari 7 pembukaan HUB baru."
       }
     },
     {
       id: "mini-tc-booking-system",
-      category: "technology",
-      image: "assets/images/project-booking-system.svg",
+      image: "assets/images/booking-system.png",
       caseStudyUrl: "case-study-booking.html",
       en: {
-        categoryLabel: "Training Facility Operations",
-        organization: "Training Operations",
-        title: "Mini Training Center Room Reservation & Check-Out System",
+        categoryLabel: "Learning Technology & Facility Ops",
+        organization: "Astro Mitra Management",
+        title: "Mini Training Center Room Booking System",
         summary:
-          "Structured room scheduling, reservation tracking, and check-out management through a web-based facility system to keep training room usage organized.",
-        metrics: ["Structured Scheduling", "Reservation & Check-Out Logs", "Reduced Booking Overlap"],
+          "Designed and implemented a web-based reservation system for 7 Mini Training Center rooms integrating Google Apps Script, Google Sheets, Google Calendar, and automated email notifications.",
+        metrics: ["7 Training Rooms", "4-Stage Automation", "Zero Schedule Overlap"],
         context:
-          "Coordinating shared training spaces required transparent booking records and clear check-out accountability across scheduled sessions.",
+          "Manual coordination for training room reservations created visibility gaps and risked overlapping schedules across concurrent training activities.",
         approach:
-          "Implemented structured reservation logging and check-out tracking through the Mini TC Web Application workflow.",
+          "Built a web booking interface connected via Google Apps Script to record reservations in Google Sheets, schedule events in Google Calendar, and trigger automatic email confirmations.",
         impact:
-          "Improved visibility of room availability and streamlined operational coordination for training sessions."
+          "Streamlined reservation coordination across 7 training rooms, improved schedule visibility, and prevented room booking conflicts."
       },
       idLang: {
-        categoryLabel: "Operasional Fasilitas Pelatihan",
-        organization: "Operasional Pelatihan",
-        title: "Sistem Reservasi & Check-Out Ruangan Mini Training Center",
+        categoryLabel: "Teknologi Pembelajaran & Operasional Fasilitas",
+        organization: "Astro Mitra Management",
+        title: "Sistem Booking Ruangan Mini Training Center",
         summary:
-          "Menata penjadwalan ruangan, pencatatan reservasi, dan pengelolaan check-out melalui sistem berbasis web agar penggunaan ruang pelatihan tertib.",
-        metrics: ["Penjadwalan Terstruktur", "Log Reservasi & Check-Out", "Minim Bentrok Jadwal"],
+          "Merancang dan mengimplementasikan sistem reservasi berbasis web untuk 7 ruangan Mini Training Center yang terintegrasi dengan Google Apps Script, Google Sheets, Google Calendar, dan notifikasi email otomatis.",
+        metrics: ["7 Ruangan Training", "Otomatisasi 4 Tahap", "Minim Bentrok Jadwal"],
         context:
-          "Koordinasi ruang pelatihan bersama membutuhkan pencatatan pemesanan yang transparan serta alur check-out yang jelas di setiap sesi.",
+          "Koordinasi pemesanan ruang pelatihan secara manual menimbulkan keterbatasan visibilitas dan risiko bentrok jadwal antar kegiatan pelatihan.",
         approach:
-          "Menerapkan pencatatan reservasi dan pemantauan check-out yang terstruktur melalui alur Mini TC Web Application.",
+          "Membangun antarmuka booking web yang terhubung melalui Google Apps Script untuk mencatat reservasi di Google Sheets, menjadwalkan di Google Calendar, dan mengirim konfirmasi email otomatis.",
         impact:
-          "Meningkatkan visibilitas ketersediaan ruangan dan mempermudah koordinasi operasional untuk setiap sesi pelatihan."
-      }
-    },
-    {
-      id: "school-enablement-tot",
-      category: "training",
-      image: "assets/images/project-school-enablement.svg",
-      caseStudyUrl: "case-study-enablement.html",
-      en: {
-        categoryLabel: "Enablement & Training of Trainers",
-        organization: "Visi Prima Nusantara / Portal Sekolah",
-        title: "Partner School Enablement, TNA & Training of Trainers",
-        summary:
-          "Conducted Training Needs Analysis, 43 school monitoring visits, digital learning guides, and internal communication workshops to strengthen platform adoption.",
-        metrics: ["43 Monitoring Visits", "TNA & User Guides", "Internal ToT & Communication"],
-        context:
-          "Partner schools and internal support teams needed structured onboarding materials, field follow-up, and stronger facilitation communication skills.",
-        approach:
-          "Combined Training Needs Analysis, step-by-step tutorials, 43 structured school monitoring visits, Training of Trainers, and internal public speaking sessions.",
-        impact:
-          "Established repeatable enablement guides and strengthened both internal trainer delivery and partner school implementation support."
-      },
-      idLang: {
-        categoryLabel: "Pendampingan Mitra & Training of Trainers",
-        organization: "Visi Prima Nusantara / Portal Sekolah",
-        title: "Pendampingan Sekolah Mitra, TNA & Training of Trainers",
-        summary:
-          "Melaksanakan Training Needs Analysis, 43 kunjungan monitoring sekolah, panduan belajar digital, serta pelatihan komunikasi internal untuk memperkuat adopsi platform.",
-        metrics: ["43 Kunjungan Monitoring", "TNA & Panduan Pengguna", "ToT & Komunikasi Internal"],
-        context:
-          "Sekolah mitra dan tim dukungan internal membutuhkan materi pendampingan yang terstruktur, tindak lanjut lapangan, serta keterampilan komunikasi fasilitasi yang kuat.",
-        approach:
-          "Menggabungkan Training Needs Analysis, tutorial langkah demi langkah, 43 kunjungan monitoring sekolah, Training of Trainers, serta sesi public speaking internal.",
-        impact:
-          "Menghasilkan panduan pendampingan yang terstandar serta memperkuat kualitas penyampaian trainer internal dan implementasi di sekolah mitra."
+          "Menyederhanakan koordinasi reservasi di 7 ruangan training, meningkatkan transparansi jadwal, dan mencegah tumpang tindih penggunaan ruangan."
       }
     }
   ],
   learningSamples: [
     {
       id: "module-graphic-design",
-      image: "assets/images/learning-graphic-design.svg",
+      image: "assets/images/graphic-design-module.png",
       en: {
         format: "Instructional Module • Visual Communication",
         title: "Basic Graphic Design Module: Public Service Announcement (PSA) Poster",
         summary:
-          "A structured practical module guiding learners from visual hierarchy fundamentals to producing a clear, high-impact public service poster.",
-        audience: "Vocational / Entry-level visual communication learners",
-        structure: "Visual hierarchy, typography contrast, layout balance, and message framing",
-        assessment: "Project-based PSA poster creation evaluated against a visual clarity rubric",
+          "A structured teaching module developed for Basic Graphic Design to guide learners in creating communicative public service posters.",
+        audience: "10th-grade Vocational High School (SMK) students and general learners",
+        structure: "3 chapters • 12 sequential learning activities • exercises • final evaluation & rubrics",
+        assessment: "Poster analysis exercises and original PSA poster creation graded with structured rubrics",
         outcomes:
-          "Equips learners with repeatable layout principles to translate public information into accessible visual artifacts."
+          "Enables learners to explain graphic media and poster concepts, analyze visual compositions, and design an original PSA poster."
       },
       idLang: {
         format: "Modul Instruksional • Komunikasi Visual",
-        title: "Modul Desain Grafis Dasar: Poster Layanan Masyarakat (PSA)",
+        title: "Modul Dasar Desain Grafis: Poster Layanan Masyarakat (PSA)",
         summary:
-          "Modul praktik terstruktur yang memandu peserta mulai dari dasar hierarki visual hingga merancang poster layanan masyarakat yang komunikatif.",
-        audience: "Peserta didik vokasi / pemula bidang komunikasi visual",
-        structure: "Hierarki visual, kontras tipografi, keseimbangan tata letak, dan perumusan pesan",
-        assessment: "Tugas proyek pembuatan poster PSA yang dinilai menggunakan rubrik kejelasan visual",
+          "Bahan ajar terstruktur untuk mata pelajaran Dasar Desain Grafis yang memandu peserta merancang poster layanan masyarakat yang komunikatif.",
+        audience: "Siswa SMK kelas 10 dan pembelajar umum",
+        structure: "3 bab • 12 aktivitas pembelajaran berurutan • latihan • evaluasi akhir & rubrik",
+        assessment: "Latihan analisis poster dan pembuatan poster PSA orisinal yang dinilai menggunakan rubrik",
         outcomes:
-          "Membekali peserta dengan prinsip tata letak terstruktur untuk mengubah informasi publik menjadi media visual yang mudah dipahami."
+          "Membekali peserta agar mampu menjelaskan konsep media grafis dan poster, menganalisis komposisi visual, serta merancang poster PSA orisinal."
       }
     },
     {
       id: "module-bim",
-      image: "assets/images/learning-bim.svg",
+      image: "assets/images/bim-module.png",
       en: {
         format: "Technical Learning Module • Digital Construction",
         title: "Building Information Modeling (BIM) Foundational Learning Module",
         summary:
-          "Step-by-step instructional material breaking down BIM workflows, spatial modeling concepts, and technical documentation standards for structured skill acquisition.",
-        audience: "Technical learners & civil/architectural modeling trainees",
-        structure: "BIM workflow concepts, 3D modeling fundamentals, and documentation standards",
-        assessment: "Guided modeling exercises and structured technical checklist verification",
+          "An introductory instructional module covering BIM fundamentals and Autodesk Revit workflows for vocational construction students.",
+        audience: "Vocational high school (SMK) students majoring in Building Modeling and Information Design (DPIB)",
+        structure: "Introduction & glossary • 3 core learning activities • answer keys",
+        assessment: "Structured concept checks and Revit interface/tool identification exercises",
         outcomes:
-          "Reduces cognitive load for complex technical software by sequencing concepts from basic navigation to structured model output."
+          "Helps learners understand BIM concepts (3D–7D, LoD, CDE, BEP) and navigate Revit Architecture, Structure, and MEP tools."
       },
       idLang: {
         format: "Modul Pembelajaran Teknis • Konstruksi Digital",
         title: "Modul Pembelajaran Dasar Building Information Modeling (BIM)",
         summary:
-          "Materi pembelajaran bertahap yang menguraikan alur kerja BIM, konsep pemodelan spasial, dan standar dokumentasi teknis secara sistematis.",
-        audience: "Peserta pelatihan teknis & pemodelan arsitektur/sipil",
-        structure: "Konsep alur kerja BIM, dasar pemodelan 3D, dan standar dokumentasi teknis",
-        assessment: "Latihan pemodelan terpandu dan verifikasi daftar periksa (checklist) teknis",
+          "Modul pembelajaran pengantar yang membahas konsep dasar BIM dan alur kerja Autodesk Revit bagi siswa vokasi konstruksi.",
+        audience: "Siswa SMK jurusan Desain Pemodelan dan Informasi Bangunan (DPIB)",
+        structure: "Pengantar & glosarium • 3 aktivitas pembelajaran inti • kunci jawaban",
+        assessment: "Latihan pemahaman konsep terstruktur dan identifikasi antarmuka serta alat kerja Revit",
         outcomes:
-          "Mengurangi beban kognitif saat mempelajari perangkat lunak teknis melalui pengurutan materi dari navigasi dasar hingga penyusunan model terstruktur."
+          "Membantu peserta memahami konsep dasar BIM (3D–7D, LoD, CDE, BEP) serta mengenali alat kerja Revit Architecture, Structure, dan MEP."
       }
     }
   ]
