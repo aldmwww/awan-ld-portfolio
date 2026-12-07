@@ -1,185 +1,411 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173b69">
-  <meta name="description" content="Muhammad Ali Darmawan — Learning & Development, instructional design, training operations, and learning technology portfolio.">
-  <title>Awan — Learning & Development Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Ali Darmawan (Awan) — Learning &amp; Development Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Muhammad Ali Darmawan (Awan), Learning & Development and Training Operations Specialist."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
   <div class="site-shell">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#home" aria-label="Awan portfolio home">
-        <span class="brand-mark">A.</span>
-        <span class="brand-copy"><strong>AWAN</strong><small>LEARNING PORTFOLIO</small></span>
-      </a>
+    <!-- Left Navigation Sidebar -->
+    <aside class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar__top">
+        <a href="#home" class="brand">
+          <span class="brand__mark" aria-hidden="true">AD</span>
+          <span class="brand__text">
+            <strong>Awan</strong>
+            <small data-i18n="brandRole">L&amp;D &amp; Training Operations</small>
+          </span>
+        </a>
 
-      <div class="profile-mini">
-        <img src="assets/images/profile-photo.jpg" alt="Portrait of Awan" class="avatar" onerror="this.onerror=null;this.src='assets/images/profile-placeholder.svg'">
-        <div><strong>M. Ali Darmawan</strong><span data-i18n="roleShort">Learning & Development</span></div>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="sidebarNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
       </div>
 
-      <nav class="side-nav" aria-label="Main navigation">
-        <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span><span data-i18n="navHome">Overview</span></a>
-        <a class="nav-link" href="#about"><span class="nav-icon">◉</span><span data-i18n="navAbout">About me</span></a>
-        <a class="nav-link" href="#expertise"><span class="nav-icon">✳</span><span data-i18n="navExpertise">Expertise</span></a>
-        <a class="nav-link" href="#projects"><span class="nav-icon">▤</span><span data-i18n="navProjects">Projects</span></a>
-        <a class="nav-link" href="#learning"><span class="nav-icon">▧</span><span data-i18n="navLearning">Learning design</span></a>
-        <a class="nav-link" href="#contact"><span class="nav-icon">↗</span><span data-i18n="navContact">Contact</span></a>
-      </nav>
+      <div class="sidebar__body" id="sidebarNav">
+        <div class="profile-card">
+          <div class="profile-card__photo-wrap">
+            <img
+              src="assets/images/profile-placeholder.svg"
+              alt="Portrait of Muhammad Ali Darmawan"
+              class="profile-card__photo"
+            />
+          </div>
+          <div class="profile-card__meta">
+            <p class="profile-card__name">Muhammad Ali Darmawan</p>
+            <p class="profile-card__title" data-i18n="sidebarTitle">
+              Learning &amp; Development Specialist
+            </p>
+          </div>
+        </div>
 
-      <div class="sidebar-bottom">
-        <span class="availability-dot"></span>
-        <span data-i18n="sidebarNote">Open to meaningful L&D opportunities</span>
+        <nav class="nav-list">
+          <a href="#home" class="nav-link is-active" data-nav="home" data-i18n="navHome">Overview</a>
+          <a href="#about" class="nav-link" data-nav="about" data-i18n="navAbout">Profile</a>
+          <a href="#expertise" class="nav-link" data-nav="expertise" data-i18n="navExpertise">Capabilities</a>
+          <a href="#projects" class="nav-link" data-nav="projects" data-i18n="navProjects">Projects</a>
+          <a href="#learning" class="nav-link" data-nav="learning" data-i18n="navLearning">Learning Design</a>
+          <a href="#contact" class="nav-link" data-nav="contact" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="sidebar__footer">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="id">ID</button>
+          </div>
+          <p class="sidebar__availability" data-i18n="availability">
+            Open to L&amp;D, Training Operations, and Instructional Design opportunities.
+          </p>
+        </div>
       </div>
-      <button class="mobile-close" id="closeMenu" aria-label="Close navigation">×</button>
     </aside>
 
-    <main class="main-content">
-      <header class="topbar">
-        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-        <div class="breadcrumb"><span data-i18n="breadcrumb">PORTFOLIO</span><span class="crumb-divider">/</span><strong id="currentSection">OVERVIEW</strong></div>
-        <div class="top-actions">
-          <span class="top-status"><i></i><span data-i18n="available">Available for opportunities</span></span>
-          <div class="language-switch" role="group" aria-label="Language">
-            <button class="lang-btn active" data-lang="en">EN</button>
-            <button class="lang-btn" data-lang="id">ID</button>
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+      <!-- Hero Section -->
+      <section id="home" class="section hero">
+        <div class="container">
+          <div class="eyebrow" data-i18n="heroEyebrow">
+            LEARNING &amp; DEVELOPMENT • TRAINING OPERATIONS • DIGITAL LEARNING
           </div>
-        </div>
-      </header>
 
-      <section class="page-section hero-section" id="home">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">LEARNING & DEVELOPMENT PROFESSIONAL</span></div>
-          <h1 data-i18n="heroTitle">Designing learning.<br><em>Improving systems.</em></h1>
-          <p class="hero-description" data-i18n="heroDescription">I work across instructional design, training operations, and technology-enabled learning solutions to make learning experiences more structured, measurable, and accessible.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects"><span data-i18n="exploreProjects">Explore projects</span><span>↗</span></a>
-            <a class="button button-quiet" href="#about" data-i18n="moreAbout">More about me</a>
-          </div>
-          <div class="hero-meta">
-            <span><b>01</b><span data-i18n="heroMeta1">Learning design</span></span>
-            <span><b>02</b><span data-i18n="heroMeta2">Training operations</span></span>
-            <span><b>03</b><span data-i18n="heroMeta3">Learning technology</span></span>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="hero-photo-frame">
-            <img src="assets/images/profile-photo.jpg" alt="Awan's professional portrait" onerror="this.onerror=null;this.src='assets/images/profile-placeholder.svg'">
-            <div class="photo-label"><span class="photo-label-dot"></span><span data-i18n="photoLabel">EDUCATIONAL TECHNOLOGY BACKGROUND</span></div>
-          </div>
-          <div class="floating-note"><span class="note-icon">✳</span><span data-i18n="floatingNote">People-centered<br>and system-minded.</span></div>
-          <div class="visual-index">PORTFOLIO — 2026</div>
-        </div>
-      </section>
+          <div class="hero__grid">
+            <div class="hero__copy">
+              <h1>
+                <span data-i18n="heroHeadlineMain">Designing structured learning systems and operational training that scale.</span>
+              </h1>
+              <p class="hero__lead" data-i18n="heroLead">
+                I am Muhammad Ali Darmawan (Awan), a Learning &amp; Development practitioner experienced in onboarding delivery, training operations, instructional design, and practical digital tools that improve training visibility and execution.
+              </p>
 
-      <section class="metrics-grid" aria-label="Career highlights">
-        <article class="metric-card">
-          <span class="metric-label" data-i18n="metricParticipants">ONBOARDING PARTICIPANTS</span>
-          <strong>2,200<span>+</span></strong>
-          <small data-i18n="metricParticipantsNote">Across operational roles</small>
-        </article>
-        <article class="metric-card">
-          <span class="metric-label" data-i18n="metricAssessment">ASSESSMENT COMPLETION</span>
-          <strong>95<span>%</span></strong>
-          <small data-i18n="metricAssessmentNote">As reported in the portfolio source</small>
-        </article>
-        <article class="metric-card">
-          <span class="metric-label" data-i18n="metricSatisfaction">TRAINING SATISFACTION</span>
-          <strong>4.6<span>/5</span></strong>
-          <small data-i18n="metricSatisfactionNote">Average participant feedback</small>
-        </article>
-        <article class="metric-card metric-card-dark">
-          <span class="metric-label" data-i18n="metricSessions">WEEKLY SESSIONS</span>
-          <strong>7–8</strong>
-          <small data-i18n="metricSessionsNote">Across operational roles</small>
-        </article>
-      </section>
+              <div class="hero__actions">
+                <a href="#projects" class="btn btn--primary" data-i18n="heroPrimaryCta">
+                  Explore Projects &amp; Case Studies
+                </a>
+                <a href="#contact" class="btn btn--secondary" data-i18n="heroSecondaryCta">
+                  Get in Touch
+                </a>
+              </div>
+            </div>
 
-      <section class="page-section section-block" id="about">
-        <div class="section-heading">
-          <div><span class="section-kicker">01 / PROFILE</span><h2 data-i18n="aboutTitle">A little about me</h2></div>
-          <span class="section-side-note" data-i18n="aboutSide">People · Process · Technology</span>
-        </div>
-        <div class="about-grid">
-          <div class="about-lead">
-            <p data-i18n="aboutLead">I am a Learning & Development professional with a background in Educational Technology and experience designing, delivering, and improving learning programs across corporate and educational environments.</p>
+            <aside class="hero__panel" aria-label="Core Profile Summary">
+              <div class="panel-header">
+                <span class="panel-kicker" data-i18n="panelKicker">CURRENT FOCUS</span>
+                <span class="status-dot" aria-hidden="true"></span>
+              </div>
+              <h2 class="panel-title" data-i18n="panelTitle">
+                Training &amp; Onboarding Officer at Astro
+              </h2>
+              <p class="panel-text" data-i18n="panelText">
+                Delivering operational onboarding sessions, managing pre-OJT readiness and participant data workflows, and building internal tracking tools for field trainers and cross-functional stakeholders.
+              </p>
+              <dl class="panel-facts">
+                <div>
+                  <dt data-i18n="factEduLabel">Education</dt>
+                  <dd data-i18n="factEduValue">B.Ed. in Educational Technology, UNY (GPA 3.88, Cum Laude)</dd>
+                </div>
+                <div>
+                  <dt data-i18n="factPrevLabel">Previous Role</dt>
+                  <dd data-i18n="factPrevValue">Assistant Supervisor – Training &amp; Support, Visi Prima Nusantara</dd>
+                </div>
+              </dl>
+            </aside>
           </div>
-          <div class="about-detail">
-            <p data-i18n="aboutDetail">My work spans instructional design, onboarding, training facilitation, learning evaluation, and learning operations. I am interested in using technology and data to improve learning processes, strengthen operational visibility, and support workforce capability development.</p>
-            <div class="education-card">
-              <span class="education-icon">✦</span>
-              <div><small data-i18n="educationLabel">EDUCATION</small><strong data-i18n="degree">Bachelor's Degree in Educational Technology</strong><span>Universitas Negeri Yogyakarta · 2020–2024</span><b>GPA 3.88 / 4.00 · Cum Laude</b></div>
+
+          <!-- Uniform Key Metrics with Context Header -->
+          <div class="hero-stats-block">
+            <p class="hero-stats-label" data-i18n="statsContextLabel">
+              ASTRO TRAINING &amp; ONBOARDING REACH (TO DATE)
+            </p>
+            <div class="hero__stats" aria-label="Selected training operations metrics">
+              <article class="stat-card">
+                <span class="stat-card__value">~2,200</span>
+                <span class="stat-card__label" data-i18n="stat1Label">Onboarding Participants</span>
+                <span class="stat-card__sub" data-i18n="stat1Sub">Operational roles across hubs</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">95%</span>
+                <span class="stat-card__label" data-i18n="stat2Label">Assessment Completion</span>
+                <span class="stat-card__sub" data-i18n="stat2Sub">Pre-OJT readiness verification</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">4.6 / 5</span>
+                <span class="stat-card__label" data-i18n="stat3Label">Average Satisfaction</span>
+                <span class="stat-card__sub" data-i18n="stat3Sub">Participant session feedback</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">2–3</span>
+                <span class="stat-card__label" data-i18n="stat4Label">Weekly Sessions</span>
+                <span class="stat-card__sub" data-i18n="stat4Sub">Live online onboarding delivery</span>
+              </article>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="page-section section-block" id="expertise">
-        <div class="section-heading">
-          <div><span class="section-kicker">02 / CAPABILITIES</span><h2 data-i18n="expertiseTitle">Areas of expertise</h2></div>
-          <span class="section-side-note" data-i18n="expertiseSide">A multidisciplinary L&D toolkit</span>
-        </div>
-        <div class="expertise-grid">
-          <article class="expertise-card"><span class="expertise-number">01</span><div class="expertise-symbol">✳</div><h3 data-i18n="exp1Title">Learning design & development</h3><p data-i18n="exp1Text">Training Needs Analysis · Instructional Design · ADDIE · Curriculum Development · Learning Materials</p></article>
-          <article class="expertise-card"><span class="expertise-number">02</span><div class="expertise-symbol">◎</div><h3 data-i18n="exp2Title">Training delivery & evaluation</h3><p data-i18n="exp2Text">Onboarding · Training Facilitation · Operational Training · Training Evaluation · Kirkpatrick · CIPP</p></article>
-          <article class="expertise-card"><span class="expertise-number">03</span><div class="expertise-symbol">▦</div><h3 data-i18n="exp3Title">Learning operations & technology</h3><p data-i18n="exp3Text">Learning Data Management · Dashboard Development · Learning Monitoring · Workflow Automation</p></article>
-          <article class="expertise-card"><span class="expertise-number">04</span><div class="expertise-symbol">↗</div><h3 data-i18n="exp4Title">Process & stakeholder management</h3><p data-i18n="exp4Text">Process Improvement · Program Coordination · Stakeholder Collaboration · Trainer Support</p></article>
-        </div>
-      </section>
+      <!-- About & Experience Section -->
+      <section id="about" class="section section--bordered">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag" data-i18n="aboutTag">01 / PROFILE &amp; EXPERIENCE</span>
+            <h2 data-i18n="aboutHeading">Bridging facilitation, instructional design, and training operations</h2>
+          </div>
 
-      <section class="page-section section-block projects-section" id="projects">
-        <div class="section-heading">
-          <div><span class="section-kicker">03 / SELECTED WORK</span><h2 data-i18n="projectsTitle">Projects & case studies</h2></div>
-          <span class="section-side-note" data-i18n="projectsSide">Selected work across learning and systems</span>
-        </div>
-        <div class="project-toolbar">
-          <p data-i18n="projectsIntro">A selection of learning programs, operational solutions, and digital tools I have contributed to.</p>
-          <div class="filter-group" id="projectFilters" aria-label="Filter projects">
-            <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All projects</button>
-            <button class="filter-btn" data-filter="operations" data-i18n="filterOperations">Operations</button>
-            <button class="filter-btn" data-filter="technology" data-i18n="filterTechnology">Technology</button>
-            <button class="filter-btn" data-filter="training" data-i18n="filterTraining">Training</button>
+          <div class="about-grid">
+            <div class="about-narrative">
+              <p data-i18n="aboutP1">
+                My background in Educational Technology shapes how I approach workplace learning: effective training requires clear learning objectives, structured delivery, reliable operational tracking, and continuous evaluation.
+              </p>
+              <p data-i18n="aboutP2">
+                Across fast-paced operations and educational technology environments, I have facilitated live onboarding and Training of Trainers programs, designed practical learning guides, and built lightweight digital systems that reduce manual coordination and improve visibility across teams.
+              </p>
+
+              <div class="edu-box">
+                <span class="edu-box__label" data-i18n="eduBoxLabel">ACADEMIC FOUNDATION</span>
+                <h3 data-i18n="eduBoxTitle">Universitas Negeri Yogyakarta (2020–2024)</h3>
+                <p data-i18n="eduBoxDesc">
+                  Bachelor’s Degree in Educational Technology • GPA 3.88 / 4.00 (Cum Laude)
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline" aria-label="Career Experience">
+              <article class="timeline-item">
+                <div class="timeline-item__meta">
+                  <span class="timeline-item__period" data-i18n="exp1Period">Current Role</span>
+                  <span class="timeline-item__org">Astro</span>
+                </div>
+                <h3 data-i18n="exp1Role">Training &amp; Onboarding Officer</h3>
+                <ul class="clean-list">
+                  <li data-i18n="exp1B1">
+                    Facilitate online onboarding sessions 2–3 times per week for diverse operational roles.
+                  </li>
+                  <li data-i18n="exp1B2">
+                    Manage participant administration, post-test completion, and pre-OJT readiness workflows across multiple Hubs, including direct coordination for five Hubs.
+                  </li>
+                  <li data-i18n="exp1B3">
+                    Track participant intake through the first five days of OJT using SSOT POJ data structures.
+                  </li>
+                  <li data-i18n="exp1B4">
+                    Developed an active OJT monitoring dashboard used by field Ranger trainers and cross-functional stakeholders to monitor learning progress.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-item__meta">
+                  <span class="timeline-item__period" data-i18n="exp2Period">Previous Experience</span>
+                  <span class="timeline-item__org">Visi Prima Nusantara / Portal Sekolah</span>
+                </div>
+                <h3 data-i18n="exp2Role">Assistant Supervisor – Training &amp; Support (formerly Training &amp; Support)</h3>
+                <ul class="clean-list">
+                  <li data-i18n="exp2B1">
+                    Conducted Training Needs Analysis (TNA) and delivered structured platform training and ongoing support for partner schools.
+                  </li>
+                  <li data-i18n="exp2B2">
+                    Completed 43 on-site and structured school monitoring visits to evaluate implementation and adoption.
+                  </li>
+                  <li data-i18n="exp2B3">
+                    Designed user tutorials, step-by-step guides, and digital learning resources for educators and administrators.
+                  </li>
+                  <li data-i18n="exp2B4">
+                    Facilitated Training of Trainers (ToT) and developed internal public speaking and client communication workshops.
+                  </li>
+                </ul>
+              </article>
+            </div>
           </div>
         </div>
-        <div class="projects-grid" id="projectsGrid"></div>
       </section>
 
-      <section class="page-section section-block learning-section" id="learning">
-        <div class="section-heading">
-          <div><span class="section-kicker">04 / INSTRUCTIONAL DESIGN</span><h2 data-i18n="learningTitle">Learning design samples</h2></div>
-          <span class="section-side-note" data-i18n="learningSide">From learning objectives to materials</span>
+      <!-- Capabilities Section -->
+      <section id="expertise" class="section section--bordered">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag" data-i18n="capTag">02 / CORE CAPABILITIES</span>
+            <h2 data-i18n="capHeading">End-to-end Learning &amp; Development execution</h2>
+          </div>
+
+          <div class="cap-grid">
+            <article class="cap-card">
+              <span class="cap-card__num">01</span>
+              <h3 data-i18n="cap1Title">Instructional &amp; Learning Experience Design</h3>
+              <p data-i18n="cap1Desc">
+                Structuring competency-based syllabi, onboarding curricula, facilitator guides, job aids, and self-paced learning modules aligned with real operational tasks.
+              </p>
+            </article>
+
+            <article class="cap-card">
+              <span class="cap-card__num">02</span>
+              <h3 data-i18n="cap2Title">Training Operations &amp; Delivery</h3>
+              <p data-i18n="cap2Desc">
+                Coordinating high-volume participant cohorts, live virtual facilitation, Training of Trainers (ToT), multi-site rollouts, and pre-OJT readiness pipelines.
+              </p>
+            </article>
+
+            <article class="cap-card">
+              <span class="cap-card__num">03</span>
+              <h3 data-i18n="cap3Title">Learning Evaluation &amp; TNA</h3>
+              <p data-i18n="cap3Desc">
+                Running Training Needs Analysis, pre/post-test verification, early OJT tracking, field monitoring visits, and satisfaction analysis to refine program quality.
+              </p>
+            </article>
+
+            <article class="cap-card">
+              <span class="cap-card__num">04</span>
+              <h3 data-i18n="cap4Title">Digital Learning &amp; Workflow Tools</h3>
+              <p data-i18n="cap4Desc">
+                Building practical dashboards, structured tracking sheets, and internal booking systems that connect training data with daily operational execution.
+              </p>
+            </article>
+          </div>
         </div>
-        <div class="learning-grid" id="learningGrid"></div>
       </section>
 
-      <section class="page-section contact-section" id="contact">
-        <div class="contact-copy">
-          <span class="section-kicker">05 / GET IN TOUCH</span>
-          <h2 data-i18n="contactTitle">Let's make learning work better.</h2>
-          <p data-i18n="contactText">Interested in learning design, training development, or technology-enabled learning projects? I would be glad to connect.</p>
-        </div>
-        <div class="contact-links">
-          <a href="mailto:madalidarm@gmail.com"><span>EMAIL</span><strong>madalidarm@gmail.com</strong><b>↗</b></a>
-          <a href="https://linkedin.com/in/aldmwwww/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>linkedin.com/in/aldmwwww/</strong><b>↗</b></a>
+      <!-- Featured Projects Section -->
+      <section id="projects" class="section section--bordered">
+        <div class="container">
+          <div class="section-head section-head--row">
+            <div>
+              <span class="section-tag" data-i18n="projTag">03 / PROJECTS &amp; CASE STUDIES</span>
+              <h2 data-i18n="projHeading">Systems, programs, and operational solutions</h2>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filterAll">
+                All
+              </button>
+              <button type="button" class="filter-btn" data-filter="operations" data-i18n="filterOps">
+                Operations
+              </button>
+              <button type="button" class="filter-btn" data-filter="technology" data-i18n="filterTech">
+                Technology
+              </button>
+              <button type="button" class="filter-btn" data-filter="training" data-i18n="filterTrain">
+                Training
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Rendered by script.js from projects.js -->
+          </div>
         </div>
       </section>
 
-      <footer class="footer"><span>© <span id="year"></span> Muhammad Ali Darmawan</span><span data-i18n="footerText">Designed with curiosity and a learning mindset.</span><a href="#home" data-i18n="backTop">Back to top ↑</a></footer>
+      <!-- Learning Design Samples Section -->
+      <section id="learning" class="section section--bordered">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag" data-i18n="learnTag">04 / LEARNING DESIGN SAMPLES</span>
+            <h2 data-i18n="learnHeading">Instructional modules &amp; structured learning artifacts</h2>
+            <p class="section-intro" data-i18n="learnIntro">
+              Selected instructional design samples demonstrating learning objective mapping, structured content chunking, media integration, and practical skill assessment.
+            </p>
+          </div>
+
+          <div class="learning-grid" id="learningGrid">
+            <!-- Rendered by script.js from projects.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-card__copy">
+              <span class="section-tag" data-i18n="contactTag">05 / CONTACT</span>
+              <h2 data-i18n="contactHeading">Let’s discuss Learning &amp; Development initiatives</h2>
+              <p data-i18n="contactDesc">
+                Available for discussions regarding Learning &amp; Development, Training Operations, Instructional Design, and digital learning projects.
+              </p>
+            </div>
+
+            <div class="contact-card__actions">
+              <a
+                href="mailto:awan.darmawan@example.com"
+                class="contact-link"
+                id="emailLink"
+                data-email="awan.darmawan@example.com"
+              >
+                <span class="contact-link__label">Email</span>
+                <strong id="emailText">awan.darmawan@example.com</strong>
+              </a>
+
+              <button type="button" class="btn btn--secondary" id="copyEmailBtn" data-i18n="copyEmailBtn">
+                Copy Email Address
+              </button>
+
+              <div class="contact-socials">
+                <a
+                  href="https://www.linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  LinkedIn ↗
+                </a>
+                <a
+                  href="https://github.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+              <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <footer class="site-footer">
+            <p>© <span id="currentYear"></span> Muhammad Ali Darmawan (Awan). <span data-i18n="footerNote">Built with semantic HTML, CSS, and vanilla JavaScript.</span></p>
+          </footer>
+        </div>
+      </section>
     </main>
   </div>
-  <div class="mobile-overlay" id="mobileOverlay"></div>
-  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
-    <article class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="modalClose" aria-label="Close project details">×</button>
-      <div id="modalContent"></div>
-    </article>
+
+  <!-- Case Study & Module Detail Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="true"></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <div>
+          <span class="modal__category" id="modalCategory"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal__close" id="closeModalBtn" aria-label="Close modal">
+          ✕
+        </button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
   </div>
+
   <script src="projects.js"></script>
   <script src="script.js"></script>
 </body>
