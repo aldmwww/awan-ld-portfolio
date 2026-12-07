@@ -1,209 +1,194 @@
-/*
-  EASY CONTENT UPDATE
-  - Edit project descriptions and labels in this file.
-  - Keep image paths inside assets/images/.
-  - For bilingual content, update both "en" and "id".
-  - Add a new project by copying one project object and changing its fields.
-*/
-const portfolioContent = {
+const PORTFOLIO_DATA = {
   projects: [
     {
-      id: "learning-monitoring",
-      category: "operations",
-      number: "01",
-      tag: { en: "LEARNING OPERATIONS", id: "LEARNING OPERATIONS" },
-      title: { en: "Onboarding & Early OJT Learning Monitoring System", id: "Onboarding & Early OJT Learning Monitoring System" },
-      short: {
-        en: "A centralized monitoring solution to organize participant records and improve visibility into Pre-OJT and early OJT progress.",
-        id: "Sistem monitoring terpusat untuk mengelola data peserta dan meningkatkan visibilitas perkembangan Pre-OJT serta awal OJT."
-      },
-      image: "assets/images/monitoring-dashboard.png",
-      imageAlt: { en: "Learning monitoring dashboard preview", id: "Pratinjau dashboard learning monitoring" },
-      role: { en: "System design, data structuring & dashboard development", id: "System design, penyusunan data & pengembangan dashboard" },
-      period: { en: "2026 · Operational learning", id: "2026 · Operational learning" },
-      metrics: [
-        { value: "450+", label: { en: "Cumulative participant records monitored", id: "Akumulasi data peserta yang dimonitor" } },
-        { value: "6", label: { en: "Field trainer dashboard users", id: "Field trainer pengguna dashboard" } },
-        { value: "Seconds", label: { en: "Data updates reflected within seconds", id: "Pembaruan data tercermin dalam hitungan detik" } }
-      ],
-      challenge: {
-        en: "Participant information was previously collected and reported through separate processes, making it difficult for field trainers to access and monitor learning progress efficiently.",
-        id: "Informasi peserta sebelumnya dikumpulkan dan dilaporkan melalui proses yang terpisah sehingga field trainer lebih sulit mengakses dan memantau perkembangan pembelajaran secara efisien."
-      },
-      solution: {
-        en: "Established a centralized Single Source of Truth (SSOT), structured participant data, and developed a monitoring dashboard to improve data accessibility and operational visibility.",
-        id: "Membangun Single Source of Truth (SSOT), menyusun struktur data peserta, dan mengembangkan dashboard monitoring untuk meningkatkan aksesibilitas data serta visibilitas operasional."
-      },
-      contribution: {
-        en: ["Designed the participant data structure and centralized SSOT.", "Developed a monitoring dashboard for field trainers.", "Supported participant progress tracking through the first five days of OJT.", "Enabled access for relevant cross-functional stakeholders."],
-        id: ["Merancang struktur data peserta dan SSOT terpusat.", "Mengembangkan dashboard monitoring untuk field trainer.", "Mendukung pemantauan perkembangan peserta hingga lima hari pertama OJT.", "Menyediakan akses bagi stakeholder lintas fungsi yang berkaitan dengan proses onboarding."]
-      },
-      architecture: [
-        { title: { en: "Data sources", id: "Sumber data" }, text: { en: "Participant intake · Attendance · Assessment · Satisfaction", id: "Intake peserta · Kehadiran · Assessment · Kepuasan" } },
-        { title: { en: "Centralized SSOT", id: "SSOT terpusat" }, text: { en: "Structured and consolidated participant database", id: "Database peserta yang terstruktur dan terkonsolidasi" } },
-        { title: { en: "Data synchronization", id: "Sinkronisasi data" }, text: { en: "Automated data updates reflected in the monitoring dashboard", id: "Pembaruan data otomatis yang tercermin pada dashboard monitoring" } },
-        { title: { en: "Monitoring dashboard", id: "Dashboard monitoring" }, text: { en: "Participant records and learning progress visibility", id: "Data peserta dan visibilitas perkembangan pembelajaran" } },
-        { title: { en: "Users & stakeholders", id: "Pengguna & stakeholder" }, text: { en: "Field trainers and relevant cross-functional stakeholders", id: "Field trainer dan stakeholder lintas fungsi yang berkaitan" } }
-      ],
-      workflow: [
-        { title: { en: "Participant intake", id: "Intake peserta" }, text: { en: "Participant information is collected and consolidated.", id: "Informasi peserta dikumpulkan dan dikonsolidasikan." } },
-        { title: { en: "Pre-OJT learning", id: "Pembelajaran Pre-OJT" }, text: { en: "Learning activity, attendance, and assessment records are documented.", id: "Aktivitas pembelajaran, kehadiran, dan hasil assessment didokumentasikan." } },
-        { title: { en: "Progress monitoring", id: "Monitoring perkembangan" }, text: { en: "Field trainers can review participant progress through the dashboard.", id: "Field trainer dapat melihat perkembangan peserta melalui dashboard." } },
-        { title: { en: "Early OJT tracking", id: "Pemantauan awal OJT" }, text: { en: "Participant progress can be monitored through the first five days of OJT.", id: "Perkembangan peserta dapat dipantau hingga lima hari pertama OJT." } },
-        { title: { en: "Cross-functional visibility", id: "Visibilitas lintas fungsi" }, text: { en: "Relevant stakeholders from connected teams and divisions can access the information.", id: "Stakeholder dari tim dan divisi lain yang berkaitan dapat mengakses informasi tersebut." } }
-      ],
-      gallery: ["assets/images/monitoring-dashboard.png", "assets/images/monitoring-workflow.png"],
-      note: {
-        en: "The workflow above describes the monitoring process and access described for this project. It does not imply that every follow-up action is automated.",
-        id: "Workflow di atas menggambarkan proses monitoring dan akses yang dijelaskan pada project ini. Diagram tersebut tidak menyatakan bahwa seluruh tindak lanjut berjalan otomatis."
-      }
-    },
-    {
-      id: "operational-training",
-      category: "training",
-      number: "02",
-      tag: { en: "TRAINING DELIVERY", id: "PELAKSANAAN TRAINING" },
-      title: { en: "Operational Onboarding & Pre-OJT Programs", id: "Program Operational Onboarding & Pre-OJT" },
-      short: {
-        en: "Designed and facilitated role-based onboarding and Pre-OJT learning activities for Driver, Picker, and IC QA roles.",
-        id: "Merancang dan memfasilitasi aktivitas onboarding dan Pre-OJT berbasis peran untuk posisi Driver, Picker, dan IC QA."
-      },
-      image: "assets/images/onboarding-training.png",
-      imageAlt: { en: "Operational onboarding training session", id: "Sesi training operational onboarding" },
-      role: { en: "Training design, facilitation & assessment", id: "Desain training, fasilitasi & assessment" },
-      period: { en: "2026 · Operational training", id: "2026 · Operational training" },
-      metrics: [
-        { value: "2,200+", label: { en: "Onboarding participants", id: "Peserta onboarding" } },
-        { value: "95%", label: { en: "Assessment completion (source metric)", id: "Penyelesaian assessment (metrik sumber)" } },
-        { value: "4.6/5", label: { en: "Average training satisfaction", id: "Rata-rata kepuasan training" } },
-        { value: "7–8", label: { en: "Sessions per week", id: "Sesi per minggu" } }
-      ],
-      challenge: {
-        en: "Operational participants needed structured, role-specific learning activities before entering their work environments.",
-        id: "Peserta operasional membutuhkan aktivitas pembelajaran terstruktur dan sesuai peran sebelum memasuki lingkungan kerja."
-      },
-      solution: {
-        en: "Delivered online and HUB-based onboarding, combining role-specific knowledge, learning assessments, and practical training activities to support participant readiness.",
-        id: "Menyelenggarakan onboarding online dan berbasis HUB dengan menggabungkan pengetahuan sesuai peran, assessment pembelajaran, dan aktivitas training praktis untuk mendukung kesiapan peserta."
-      },
-      contribution: {
-        en: ["Facilitated virtual onboarding sessions for Driver, Picker, and IC QA participants.", "Delivered face-to-face onboarding during walk-in sessions at HUB locations.", "Administered post-training assessments to evaluate participant understanding."],
-        id: ["Memfasilitasi onboarding virtual untuk peserta Driver, Picker, dan IC QA.", "Menyampaikan onboarding tatap muka pada sesi walk-in di lokasi HUB.", "Melaksanakan post-training assessment untuk mengevaluasi pemahaman peserta."]
-      },
-      note: {
-        en: "The current portfolio source labels the 95% metric as assessment completion. Confirm the exact calculation and reporting period before publishing if you intend to relabel it as a pass rate.",
-        id: "Portfolio sumber saat ini menyebut metrik 95% sebagai assessment completion. Pastikan definisi perhitungan dan periode pelaporannya sebelum mengubah label menjadi pass rate."
-      }
-    },
-    {
-      id: "booking-system",
+      id: "ojt-monitoring-dashboard",
       category: "technology",
-      number: "03",
-      tag: { en: "LEARNING TECHNOLOGY", id: "LEARNING TECHNOLOGY" },
-      title: { en: "Mini Training Center Booking System", id: "Mini Training Center Booking System" },
-      short: {
-        en: "A web-based room booking solution to streamline reservations and utilization across seven Mini Training Center rooms.",
-        id: "Sistem booking ruangan berbasis web untuk menyederhanakan reservasi dan pemanfaatan tujuh ruangan Mini Training Center."
+      image: "assets/images/project-monitoring-dashboard.svg",
+      caseStudyUrl: "case-study-monitoring.html",
+      en: {
+        categoryLabel: "Learning Analytics & Operations Tool",
+        organization: "Astro",
+        title: "Onboarding & Early OJT Learning Monitoring System",
+        summary:
+          "Built a structured monitoring dashboard tracking participant intake from onboarding completion through the first five days of On-the-Job Training (OJT) using SSOT POJ data.",
+        metrics: ["Days 1–5 OJT Visibility", "SSOT POJ Integration", "Active Field & Stakeholder Use"],
+        context:
+          "Field Ranger trainers and cross-functional stakeholders needed clear visibility into new joiner progress between online onboarding and early OJT execution across operational Hubs.",
+        approach:
+          "Connected participant intake records with SSOT POJ tracking structures to standardize daily OJT check-ins, post-test readiness status, and early operational progression.",
+        impact:
+          "Actively adopted by field trainers and cross-functional stakeholders to monitor onboarding throughput, identify follow-up needs early, and align operational handoffs."
       },
-      image: "assets/images/booking-system.png",
-      imageAlt: { en: "Mini Training Center booking system preview", id: "Pratinjau sistem booking Mini Training Center" },
-      role: { en: "Requirements, workflow, UI, data structure & implementation", id: "Requirement, workflow, UI, struktur data & implementasi" },
-      period: { en: "Project showcase", id: "Showcase project" },
-      metrics: [
-        { value: "7", label: { en: "Training rooms", id: "Ruangan training" } },
-        { value: "4", label: { en: "Connected workflow stages", id: "Tahapan workflow terhubung" } }
-      ],
-      challenge: {
-        en: "Manual booking coordination created challenges in reservation visibility and increased the risk of scheduling conflicts.",
-        id: "Koordinasi booking manual menimbulkan tantangan dalam visibilitas reservasi dan meningkatkan risiko benturan jadwal."
+      idLang: {
+        categoryLabel: "Analitik Pembelajaran & Alat Operasional",
+        organization: "Astro",
+        title: "Sistem Monitoring Pembelajaran Onboarding & Awal OJT",
+        summary:
+          "Membangun dashboard pemantauan terstruktur untuk melacak peserta sejak selesai onboarding hingga lima hari pertama On-the-Job Training (OJT) menggunakan data SSOT POJ.",
+        metrics: ["Visibilitas OJT Hari 1–5", "Integrasi SSOT POJ", "Digunakan Aktif oleh Tim Lapangan"],
+        context:
+          "Trainer lapangan (Ranger) dan pemangku kepentingan lintas divisi membutuhkan visibilitas yang jelas atas perkembangan peserta baru dari tahap onboarding daring hingga pelaksanaan awal OJT di berbagai Hub.",
+        approach:
+          "Menghubungkan data peserta masuk dengan struktur pelacakan SSOT POJ untuk menstandarkan pemantauan harian OJT, status kesiapan post-test, dan progres operasional awal.",
+        impact:
+          "Digunakan secara aktif oleh trainer lapangan dan tim terkait untuk memantau kelancaran onboarding, mendeteksi kebutuhan pendampingan lebih awal, dan menyelaraskan proses serah terima operasional."
+      }
+    },
+    {
+      id: "operational-onboarding-program",
+      category: "operations",
+      image: "assets/images/project-onboarding-operations.svg",
+      caseStudyUrl: "case-study-onboarding.html",
+      en: {
+        categoryLabel: "Training Operations & Facilitation",
+        organization: "Astro",
+        title: "Multi-Hub Operational Onboarding & Pre-OJT Program",
+        summary:
+          "Managed end-to-end online onboarding delivery, post-test verification, and pre-OJT coordination across multiple Hubs, directly supporting five operational Hubs.",
+        metrics: ["~2,200 Participants", "95% Assessment Completion", "4.6 / 5 Satisfaction"],
+        context:
+          "High-frequency operational hiring required consistent onboarding sessions 2–3 times per week without sacrificing participant readiness before field placement.",
+        approach:
+          "Standardized live online session delivery, participant data tracking, post-test administration, and pre-OJT readiness verification across multiple operational Hubs.",
+        impact:
+          "Trained approximately 2,200 participants with 95% assessment completion and an average session satisfaction score of 4.6 out of 5."
       },
-      solution: {
-        en: "Developed a web-based booking workflow integrated with Google Sheets, Google Calendar, and email notifications.",
-        id: "Mengembangkan alur booking berbasis web yang terintegrasi dengan Google Sheets, Google Calendar, dan notifikasi email."
+      idLang: {
+        categoryLabel: "Operasional Pelatihan & Fasilitasi",
+        organization: "Astro",
+        title: "Program Onboarding Operasional Multi-Hub & Pra-OJT",
+        summary:
+          "Mengelola pelaksanaan onboarding daring, verifikasi post-test, dan koordinasi pra-OJT di berbagai Hub, termasuk menangani lima Hub operasional secara langsung.",
+        metrics: ["~2.200 Peserta", "95% Penyelesaian Asesmen", "Kepuasan 4,6 / 5"],
+        context:
+          "Rekrutmen operasional berfrekuensi tinggi membutuhkan sesi onboarding yang konsisten sebanyak 2–3 kali per minggu dengan tetap menjaga kesiapan peserta sebelum penempatan lapangan.",
+        approach:
+          "Menstandarkan penyampaian sesi daring, pencatatan data peserta, pelaksanaan post-test, serta verifikasi kesiapan pra-OJT di berbagai Hub operasional.",
+        impact:
+          "Melatih sekitar 2.200 peserta dengan tingkat penyelesaian asesmen 95% dan skor kepuasan sesi rata-rata 4,6 dari 5."
+      }
+    },
+    {
+      id: "mini-tc-booking-system",
+      category: "technology",
+      image: "assets/images/project-booking-system.svg",
+      caseStudyUrl: "case-study-booking.html",
+      en: {
+        categoryLabel: "Training Facility Operations",
+        organization: "Training Operations",
+        title: "Mini Training Center Room Reservation & Check-Out System",
+        summary:
+          "Structured room scheduling, reservation tracking, and check-out management through a web-based facility system to keep training room usage organized.",
+        metrics: ["Structured Scheduling", "Reservation & Check-Out Logs", "Reduced Booking Overlap"],
+        context:
+          "Coordinating shared training spaces required transparent booking records and clear check-out accountability across scheduled sessions.",
+        approach:
+          "Implemented structured reservation logging and check-out tracking through the Mini TC Web Application workflow.",
+        impact:
+          "Improved visibility of room availability and streamlined operational coordination for training sessions."
       },
-      contribution: {
-        en: ["Handled system requirements and workflow design.", "Designed the user interface and data structure.", "Implemented the booking system and its integrations."],
-        id: ["Menangani kebutuhan sistem dan desain workflow.", "Merancang user interface dan struktur data.", "Mengimplementasikan sistem booking beserta integrasinya."]
+      idLang: {
+        categoryLabel: "Operasional Fasilitas Pelatihan",
+        organization: "Operasional Pelatihan",
+        title: "Sistem Reservasi & Check-Out Ruangan Mini Training Center",
+        summary:
+          "Menata penjadwalan ruangan, pencatatan reservasi, dan pengelolaan check-out melalui sistem berbasis web agar penggunaan ruang pelatihan tertib.",
+        metrics: ["Penjadwalan Terstruktur", "Log Reservasi & Check-Out", "Minim Bentrok Jadwal"],
+        context:
+          "Koordinasi ruang pelatihan bersama membutuhkan pencatatan pemesanan yang transparan serta alur check-out yang jelas di setiap sesi.",
+        approach:
+          "Menerapkan pencatatan reservasi dan pemantauan check-out yang terstruktur melalui alur Mini TC Web Application.",
+        impact:
+          "Meningkatkan visibilitas ketersediaan ruangan dan mempermudah koordinasi operasional untuk setiap sesi pelatihan."
+      }
+    },
+    {
+      id: "school-enablement-tot",
+      category: "training",
+      image: "assets/images/project-school-enablement.svg",
+      caseStudyUrl: "case-study-enablement.html",
+      en: {
+        categoryLabel: "Enablement & Training of Trainers",
+        organization: "Visi Prima Nusantara / Portal Sekolah",
+        title: "Partner School Enablement, TNA & Training of Trainers",
+        summary:
+          "Conducted Training Needs Analysis, 43 school monitoring visits, digital learning guides, and internal communication workshops to strengthen platform adoption.",
+        metrics: ["43 Monitoring Visits", "TNA & User Guides", "Internal ToT & Communication"],
+        context:
+          "Partner schools and internal support teams needed structured onboarding materials, field follow-up, and stronger facilitation communication skills.",
+        approach:
+          "Combined Training Needs Analysis, step-by-step tutorials, 43 structured school monitoring visits, Training of Trainers, and internal public speaking sessions.",
+        impact:
+          "Established repeatable enablement guides and strengthened both internal trainer delivery and partner school implementation support."
       },
-      architecture: [
-        { title: { en: "Booking website", id: "Website booking" }, text: { en: "User submits a room reservation.", id: "Pengguna mengajukan reservasi ruangan." } },
-        { title: { en: "Google Sheets", id: "Google Sheets" }, text: { en: "Booking information is recorded.", id: "Informasi booking dicatat." } },
-        { title: { en: "Google Calendar", id: "Google Calendar" }, text: { en: "Reservation is scheduled in the calendar.", id: "Reservasi dijadwalkan di kalender." } },
-        { title: { en: "Email notification", id: "Notifikasi email" }, text: { en: "Confirmation is sent to the requester.", id: "Konfirmasi dikirim kepada pemohon." } }
-      ],
-      note: {
-        en: "The project source describes calendar integration and email confirmation. Add availability validation only if it is implemented in the actual system.",
-        id: "Sumber project menjelaskan integrasi kalender dan konfirmasi email. Tambahkan validasi ketersediaan hanya jika fitur tersebut benar-benar diterapkan."
+      idLang: {
+        categoryLabel: "Pendampingan Mitra & Training of Trainers",
+        organization: "Visi Prima Nusantara / Portal Sekolah",
+        title: "Pendampingan Sekolah Mitra, TNA & Training of Trainers",
+        summary:
+          "Melaksanakan Training Needs Analysis, 43 kunjungan monitoring sekolah, panduan belajar digital, serta pelatihan komunikasi internal untuk memperkuat adopsi platform.",
+        metrics: ["43 Kunjungan Monitoring", "TNA & Panduan Pengguna", "ToT & Komunikasi Internal"],
+        context:
+          "Sekolah mitra dan tim dukungan internal membutuhkan materi pendampingan yang terstruktur, tindak lanjut lapangan, serta keterampilan komunikasi fasilitasi yang kuat.",
+        approach:
+          "Menggabungkan Training Needs Analysis, tutorial langkah demi langkah, 43 kunjungan monitoring sekolah, Training of Trainers, serta sesi public speaking internal.",
+        impact:
+          "Menghasilkan panduan pendampingan yang terstandar serta memperkuat kualitas penyampaian trainer internal dan implementasi di sekolah mitra."
       }
     }
   ],
   learningSamples: [
     {
-      id: "graphic-design",
-      title: { en: "Basic Graphic Design", id: "Basic Graphic Design" },
-      subtitle: { en: "Public Service Advertisement (PSA) Poster", id: "Poster Public Service Advertisement (PSA)" },
-      image: "assets/images/graphic-design-module.png",
-      audience: { en: "10th-grade vocational high school students and general learners", id: "Siswa SMK kelas 10 dan pembelajar umum" },
-      objectives: {
-        en: ["Explain graphic media and poster concepts.", "Analyze existing posters.", "Create an original PSA poster."],
-        id: ["Menjelaskan konsep media grafis dan poster.", "Menganalisis poster yang sudah ada.", "Membuat poster PSA orisinal."]
+      id: "module-graphic-design",
+      image: "assets/images/learning-graphic-design.svg",
+      en: {
+        format: "Instructional Module • Visual Communication",
+        title: "Basic Graphic Design Module: Public Service Announcement (PSA) Poster",
+        summary:
+          "A structured practical module guiding learners from visual hierarchy fundamentals to producing a clear, high-impact public service poster.",
+        audience: "Vocational / Entry-level visual communication learners",
+        structure: "Visual hierarchy, typography contrast, layout balance, and message framing",
+        assessment: "Project-based PSA poster creation evaluated against a visual clarity rubric",
+        outcomes:
+          "Equips learners with repeatable layout principles to translate public information into accessible visual artifacts."
       },
-      structure: { en: "3 chapters · 12 sequential learning activities · exercises · final evaluation and rubrics", id: "3 bab · 12 aktivitas pembelajaran berurutan · latihan · evaluasi akhir dan rubrik" }
+      idLang: {
+        format: "Modul Instruksional • Komunikasi Visual",
+        title: "Modul Desain Grafis Dasar: Poster Layanan Masyarakat (PSA)",
+        summary:
+          "Modul praktik terstruktur yang memandu peserta mulai dari dasar hierarki visual hingga merancang poster layanan masyarakat yang komunikatif.",
+        audience: "Peserta didik vokasi / pemula bidang komunikasi visual",
+        structure: "Hierarki visual, kontras tipografi, keseimbangan tata letak, dan perumusan pesan",
+        assessment: "Tugas proyek pembuatan poster PSA yang dinilai menggunakan rubrik kejelasan visual",
+        outcomes:
+          "Membekali peserta dengan prinsip tata letak terstruktur untuk mengubah informasi publik menjadi media visual yang mudah dipahami."
+      }
     },
     {
-      id: "bim",
-      title: { en: "Building Information Modeling (BIM)", id: "Building Information Modeling (BIM)" },
-      subtitle: { en: "Introduction to BIM and Revit", id: "Pengenalan BIM dan Revit" },
-      image: "assets/images/bim-module.png",
-      audience: { en: "Vocational high school students majoring in Building Modeling and Information Design (DPIB)", id: "Siswa SMK jurusan Desain Pemodelan dan Informasi Bangunan (DPIB)" },
-      objectives: {
-        en: ["Explain BIM fundamentals (3D–7D, LoD, CDE, BEP).", "Understand Revit's interface and core concepts.", "Identify tools across Revit Architecture, Structure, and MEP."],
-        id: ["Menjelaskan dasar BIM (3D–7D, LoD, CDE, BEP).", "Memahami interface dan konsep dasar Revit.", "Mengidentifikasi tools Revit Architecture, Structure, dan MEP."]
+      id: "module-bim",
+      image: "assets/images/learning-bim.svg",
+      en: {
+        format: "Technical Learning Module • Digital Construction",
+        title: "Building Information Modeling (BIM) Foundational Learning Module",
+        summary:
+          "Step-by-step instructional material breaking down BIM workflows, spatial modeling concepts, and technical documentation standards for structured skill acquisition.",
+        audience: "Technical learners & civil/architectural modeling trainees",
+        structure: "BIM workflow concepts, 3D modeling fundamentals, and documentation standards",
+        assessment: "Guided modeling exercises and structured technical checklist verification",
+        outcomes:
+          "Reduces cognitive load for complex technical software by sequencing concepts from basic navigation to structured model output."
       },
-      structure: { en: "Introduction and glossary · 3 core learning activities · answer keys", id: "Pengantar dan glosarium · 3 aktivitas pembelajaran inti · kunci jawaban" }
+      idLang: {
+        format: "Modul Pembelajaran Teknis • Konstruksi Digital",
+        title: "Modul Pembelajaran Dasar Building Information Modeling (BIM)",
+        summary:
+          "Materi pembelajaran bertahap yang menguraikan alur kerja BIM, konsep pemodelan spasial, dan standar dokumentasi teknis secara sistematis.",
+        audience: "Peserta pelatihan teknis & pemodelan arsitektur/sipil",
+        structure: "Konsep alur kerja BIM, dasar pemodelan 3D, dan standar dokumentasi teknis",
+        assessment: "Latihan pemodelan terpandu dan verifikasi daftar periksa (checklist) teknis",
+        outcomes:
+          "Mengurangi beban kognitif saat mempelajari perangkat lunak teknis melalui pengurutan materi dari navigasi dasar hingga penyusunan model terstruktur."
+      }
     }
   ]
-};
-
-const translations = {
-  en: {
-    roleShort:"Learning & Development", navHome:"Overview", navAbout:"About me", navExpertise:"Expertise", navProjects:"Projects", navLearning:"Learning design", navContact:"Contact",
-    sidebarNote:"Open to meaningful L&D opportunities", breadcrumb:"PORTFOLIO", available:"Available for opportunities",
-    heroEyebrow:"LEARNING & DEVELOPMENT PROFESSIONAL", heroTitle:"Designing learning.<br><em>Improving systems.</em>",
-    heroDescription:"I work across instructional design, training operations, and technology-enabled learning solutions to make learning experiences more structured, measurable, and accessible.",
-    exploreProjects:"Explore projects", moreAbout:"More about me", heroMeta1:"Learning design", heroMeta2:"Training operations", heroMeta3:"Learning technology", photoLabel:"EDUCATIONAL TECHNOLOGY BACKGROUND", floatingNote:"People-centered<br>and system-minded.",
-    metricParticipants:"ONBOARDING PARTICIPANTS", metricParticipantsNote:"Across operational roles", metricAssessment:"ASSESSMENT COMPLETION", metricAssessmentNote:"As reported in the portfolio source", metricSatisfaction:"TRAINING SATISFACTION", metricSatisfactionNote:"Average participant feedback", metricSessions:"WEEKLY SESSIONS", metricSessionsNote:"Across operational roles",
-    aboutTitle:"A little about me", aboutSide:"People · Process · Technology", aboutLead:"I am a Learning & Development professional with a background in Educational Technology and experience designing, delivering, and improving learning programs across corporate and educational environments.",
-    aboutDetail:"My work spans instructional design, onboarding, training facilitation, learning evaluation, and learning operations. I am interested in using technology and data to improve learning processes, strengthen operational visibility, and support workforce capability development.",
-    educationLabel:"EDUCATION", degree:"Bachelor's Degree in Educational Technology", expertiseTitle:"Areas of expertise", expertiseSide:"A multidisciplinary L&D toolkit",
-    exp1Title:"Learning design & development", exp1Text:"Training Needs Analysis · Instructional Design · ADDIE · Curriculum Development · Learning Materials",
-    exp2Title:"Training delivery & evaluation", exp2Text:"Onboarding · Training Facilitation · Operational Training · Training Evaluation · Kirkpatrick · CIPP",
-    exp3Title:"Learning operations & technology", exp3Text:"Learning Data Management · Dashboard Development · Learning Monitoring · Workflow Automation",
-    exp4Title:"Process & stakeholder management", exp4Text:"Process Improvement · Program Coordination · Stakeholder Collaboration · Trainer Support",
-    projectsTitle:"Projects & case studies", projectsSide:"Selected work across learning and systems", projectsIntro:"A selection of learning programs, operational solutions, and digital tools I have contributed to.",
-    filterAll:"All projects", filterOperations:"Operations", filterTechnology:"Technology", filterTraining:"Training", viewCase:"View case study ↗",
-    learningTitle:"Learning design samples", learningSide:"From learning objectives to materials", audience:"TARGET AUDIENCE", objectives:"LEARNING OBJECTIVES", structure:"LEARNING STRUCTURE", viewSample:"View sample details ↗",
-    contactTitle:"Let's make learning work better.", contactText:"Interested in learning design, training development, or technology-enabled learning projects? I would be glad to connect.",
-    footerText:"Designed with curiosity and a learning mindset.", backTop:"Back to top ↑", challenge:"CHALLENGE", solution:"SOLUTION", contribution:"MY CONTRIBUTION", architecture:"SYSTEM ARCHITECTURE", workflow:"MONITORING WORKFLOW", projectMetrics:"PROJECT SNAPSHOTS", note:"NOTE"
-  },
-  id: {
-    roleShort:"Learning & Development", navHome:"Ringkasan", navAbout:"Tentang saya", navExpertise:"Keahlian", navProjects:"Project", navLearning:"Desain pembelajaran", navContact:"Kontak",
-    sidebarNote:"Terbuka untuk peluang L&D yang relevan", breadcrumb:"PORTOFOLIO", available:"Terbuka untuk peluang",
-    heroEyebrow:"PROFESIONAL LEARNING & DEVELOPMENT", heroTitle:"Merancang pembelajaran.<br><em>Meningkatkan sistem.</em>",
-    heroDescription:"Saya berfokus pada instructional design, operasional training, dan solusi pembelajaran berbasis teknologi untuk membuat pengalaman belajar lebih terstruktur, terukur, dan mudah diakses.",
-    exploreProjects:"Lihat project", moreAbout:"Tentang saya", heroMeta1:"Desain pembelajaran", heroMeta2:"Operasional training", heroMeta3:"Teknologi pembelajaran", photoLabel:"LATAR BELAKANG TEKNOLOGI PENDIDIKAN", floatingNote:"Berpusat pada manusia<br>dan berorientasi sistem.",
-    metricParticipants:"PESERTA ONBOARDING", metricParticipantsNote:"Dari berbagai peran operasional", metricAssessment:"PENYELESAIAN ASSESSMENT", metricAssessmentNote:"Sesuai keterangan pada portfolio sumber", metricSatisfaction:"KEPUASAN TRAINING", metricSatisfactionNote:"Rata-rata feedback peserta", metricSessions:"SESI PER MINGGU", metricSessionsNote:"Dari berbagai peran operasional",
-    aboutTitle:"Tentang saya", aboutSide:"People · Process · Technology", aboutLead:"Saya adalah profesional Learning & Development dengan latar belakang Teknologi Pendidikan dan pengalaman merancang, menyampaikan, serta mengembangkan program pembelajaran di lingkungan korporat dan pendidikan.",
-    aboutDetail:"Pengalaman saya mencakup instructional design, onboarding, fasilitasi training, evaluasi pembelajaran, dan learning operations. Saya tertarik memanfaatkan teknologi dan data untuk meningkatkan proses pembelajaran, memperkuat visibilitas operasional, dan mendukung pengembangan kompetensi tenaga kerja.",
-    educationLabel:"PENDIDIKAN", degree:"Sarjana Teknologi Pendidikan", expertiseTitle:"Area keahlian", expertiseSide:"Keahlian multidisipliner L&D",
-    exp1Title:"Desain & pengembangan pembelajaran", exp1Text:"Training Needs Analysis · Instructional Design · ADDIE · Pengembangan Kurikulum · Materi Pembelajaran",
-    exp2Title:"Pelaksanaan & evaluasi training", exp2Text:"Onboarding · Fasilitasi Training · Operational Training · Evaluasi Training · Kirkpatrick · CIPP",
-    exp3Title:"Learning operations & technology", exp3Text:"Pengelolaan Data Pembelajaran · Pengembangan Dashboard · Learning Monitoring · Workflow Automation",
-    exp4Title:"Proses & pengelolaan stakeholder", exp4Text:"Perbaikan Proses · Koordinasi Program · Kolaborasi Stakeholder · Dukungan Trainer",
-    projectsTitle:"Project & studi kasus", projectsSide:"Karya pilihan di bidang pembelajaran dan sistem", projectsIntro:"Pilihan program pembelajaran, solusi operasional, dan tools digital yang pernah saya kontribusikan.",
-    filterAll:"Semua project", filterOperations:"Operasional", filterTechnology:"Teknologi", filterTraining:"Training", viewCase:"Lihat studi kasus ↗",
-    learningTitle:"Contoh desain pembelajaran", learningSide:"Dari tujuan belajar hingga materi", audience:"TARGET PESERTA", objectives:"TUJUAN PEMBELAJARAN", structure:"STRUKTUR PEMBELAJARAN", viewSample:"Lihat detail contoh ↗",
-    contactTitle:"Mari kembangkan pembelajaran yang lebih baik.", contactText:"Tertarik berdiskusi tentang desain pembelajaran, pengembangan training, atau project pembelajaran berbasis teknologi? Saya terbuka untuk terhubung.",
-    footerText:"Dibangun dengan rasa ingin tahu dan semangat belajar.", backTop:"Kembali ke atas ↑", challenge:"TANTANGAN", solution:"SOLUSI", contribution:"KONTRIBUSI SAYA", architecture:"ARSITEKTUR SISTEM", workflow:"ALUR MONITORING", projectMetrics:"RINGKASAN PROJECT", note:"CATATAN"
-  }
 };
