@@ -100,8 +100,10 @@
       modalStructure: "Module Structure & Activities",
       modalAssessment: "Assessment & Evaluation",
       footerNote: "Built with semantic HTML, CSS, and vanilla JavaScript."
+      viewModuleDetails: "Open Sample PDF in Drive ↗",
     },
     id: {
+      viewModuleDetails: "Lihat Sampel Modul di Drive ↗",
       brandRole: "L&D & Operasional Pelatihan",
       sidebarTitle: "Profesional Learning & Development",
       navHome: "Ringkasan",
@@ -303,12 +305,20 @@
         return `
           <article class="learning-card">
             <div class="learning-card__media">
-              <img
-                src="${escapeHTML(sample.image)}"
-                alt="${escapeHTML(content.title)}"
-                loading="lazy"
-                onerror="this.onerror=null;this.src='assets/images/project-placeholder.svg'"
-              />
+              <a
+                href="${escapeHTML(sample.driveUrl)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="learning-card__media-link"
+                aria-label="${escapeHTML(content.title)}"
+              >
+                <img
+                  src="${escapeHTML(sample.image)}"
+                  alt="${escapeHTML(content.title)}"
+                  loading="lazy"
+                  onerror="this.onerror=null;this.src='assets/images/project-placeholder.svg'"
+                />
+              </a>
             </div>
             <div class="learning-card__body">
               <span class="learning-card__format">${escapeHTML(content.format)}</span>
@@ -320,9 +330,14 @@
                 <div><strong>${escapeHTML(dict.modalAssessment)}:</strong> ${escapeHTML(content.assessment)}</div>
               </div>
               <div class="learning-card__footer">
-                <button type="button" class="project-card__btn" data-module-id="${escapeHTML(sample.id)}">
+                <a
+                  href="${escapeHTML(sample.driveUrl)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-card__btn"
+                >
                   ${escapeHTML(dict.viewModuleDetails)}
-                </button>
+                </a>
               </div>
             </div>
           </article>
@@ -330,7 +345,6 @@
       })
       .join("");
   }
-
   function openProjectModal(projectId) {
     const project = PORTFOLIO_DATA.projects.find((p) => p.id === projectId);
     if (!project || !modal) return;
