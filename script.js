@@ -84,7 +84,7 @@
       projHeading: "Systems, programs, and operational solutions",
       viewCaseStudy: "Quick Summary →",
       openFullCaseStudy: "Open Full Case Study ↗",
-      viewModuleDetails: "Inspect Module Design →",
+      viewModuleDetails: "Open Sample PDF in Drive ↗",
       learnTag: "04 / LEARNING DESIGN SAMPLES",
       learnHeading: "Instructional modules & structured learning artifacts",
       learnIntro:
@@ -100,7 +100,6 @@
       modalStructure: "Module Structure & Activities",
       modalAssessment: "Assessment & Evaluation",
       footerNote: "Built with semantic HTML, CSS, and vanilla JavaScript."
-      viewModuleDetails: "Open Sample PDF in Drive ↗",
     },
     id: {
       viewModuleDetails: "Lihat Sampel Modul di Drive ↗",
@@ -345,6 +344,7 @@
       })
       .join("");
   }
+
   function openProjectModal(projectId) {
     const project = PORTFOLIO_DATA.projects.find((p) => p.id === projectId);
     if (!project || !modal) return;
